@@ -1,0 +1,37 @@
+# Description
+
+In the course of trying to develop a new character for the game it is inevitable that you'll want to create a new color for that character. Just like The Ironclad is red and The Silent is green, your custom character will need a color, maybe cyan or orange or yellow.
+
+# Enums
+
+The base game denotes color using the `AbstractCard.CardColor` enum so in order to add a new color to the game you must patch the enum using `ModTheSpire`'s enum patching feature. Here is an example of how to do so:
+```java
+import com.evacipated.cardcrawl.modthespire.lib.SpireEnum;
+import com.megacrit.cardcrawl.cards.AbstractCard;
+
+public class AbstractCardEnum {
+
+	@SpireEnum
+	public static AbstractCard.CardColor MY_CUSTOM_COLOR;
+	
+}
+```
+
+# API
+`addColor(String color, Color bgColor, Color backColor, Color frameColor, Color frameOutlineColor, Color descBoxColor, Color trailVfxColor, Color glowColor, String attackBg, String skillBg, String powerBg, String energyOrb, String attackBgPortrait, String skillBgPortrait, String powerBgPortrait, String energyOrbPortrait)`
+
+* `color` - this should be `MY_CUSTOM_COLOR.toString()`
+* `bgColor` - background color
+* `backColor` - back color
+* `frameColor` - frame color
+* `frameOutlineColor` - frame outline color
+* `descBoxColor` - the description box color
+* `glowColor` - glow color
+* `attackBg` - path to your attack background image (paths start at the root of your jar)
+* `skillBg` - path to your skill background image (paths start at the root of your jar)
+* `powerBg` - path to your power background image (paths start at the root of your jar)
+* `energyOrb` - path to your energy orb image (paths start at the root of your jar)
+* `attackBgPortrait` - path to your attack background image for the card inspect view (paths start at the root of your jar)
+* `skillBgPortrait` - path to your skill background image for the card inspect view (paths start at the root of your jar)
+* `powerBgPortrait` - path to your power background image for the card inspect view (paths start at the root of your jar)
+* `energyOrbPortrait` - path to your energy orb image for the card inspect view (paths start at the root of your jar)
