@@ -2,7 +2,7 @@
 `CustomCard(String id, String name, String img, int cost, String rawDescription, CardType type, CardColor color, CardRarity rarity, CardTarget target, int cardPool)`
 * `id` - the card id
 * `name` - the name of the card
-* `img` - the path to the img for this card (image path starts at the root of your `jar`)
+* `img` - the path to the img for this card (image path starts at the root of your `jar`) (250px x 190px)
 * `cost` - the energy cost of the card
 * `rawDescription` - the description for the card
 * `type` - the card type, e.g. `ATTACK`, `SKILL`, `POWER`
@@ -79,3 +79,7 @@ extends CustomCard {
     }
 }
 ```
+
+# Note about Inspect View
+
+In the Card Library screen in the Compendium there is an inspect view that brings up a larger version of your card. This is found automatically based off of the original image location by adding a `_p` to the name. This art should have size 500px x 380px. An example of how the name changes works is `img/my_card.png` becomes `img/my_card_p.png`.
