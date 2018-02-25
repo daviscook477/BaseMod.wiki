@@ -33,4 +33,9 @@ Take a look around the wiki to learn the specifics of exactly what BaseMod has t
 
 ## For Modders
 * https://github.com/daviscook477/BaseMod/wiki/Hooks
+* https://github.com/daviscook477/BaseMod/wiki/Custom-Cards
+* https://github.com/daviscook477/BaseMod/wiki/Custom-Card-Colors
+* https://github.com/daviscook477/BaseMod/wiki/Custom-Characters
+* https://github.com/daviscook477/BaseMod/wiki/Mod-Badges
 * https://github.com/daviscook477/BaseMod/wiki/Examples
+* https://github.com/daviscook477/BaseMod/wiki/FAQ
