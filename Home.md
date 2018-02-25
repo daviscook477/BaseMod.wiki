@@ -4,6 +4,20 @@ This wiki is designed as a place for players using mods to look up install steps
 
 ## What is BaseMod?
 
-BaseMod is a modding API for Slay The Spire that allows for modders to more easily hook into the functionality of the base game without having to go through the tedious process of creating lots of bytecode patches. It supports things like adding custom relics, custom cards (with entirely new card colors), and custom player classes. Future plans are to expand this API to encompass even more parts of the game (like potions, events, fights, etc...). There are currently hooks to deal with card draw, card exhaust, all different parts of the game's exeuction like post-battle, pre-game-start, etc... Take a look around the wiki to learn more about exactly what BaseMod has to offer.
+BaseMod is a modding API for Slay The Spire that allows for modders to more easily hook into the functionality of the base game without having to go through the tedious process of creating lots of bytecode patches. 
+
+It supports things like:
+1. Adding custom relics
+2. Adding custom cards (with entirely new card colors)
+3. Adding custom player classes
+
+Future plans are to expand this API to encompass even more parts of the game (like potions, events, fights, etc...)
+
+There are currently hooks to deal with:
+1. Card draw
+2. Card exhaust
+3. Many different parts of the game's execution like post-battle, pre-game-start, etc...
+
+Take a look around the wiki to learn the specifics of exactly what BaseMod has to offer.
 
 ## Links
