@@ -25,7 +25,12 @@ Take a look around the wiki to learn the specifics of exactly what BaseMod has t
 * https://github.com/daviscook477/BaseMod/wiki/Card-IDs
 * https://github.com/daviscook477/BaseMod/wiki/Encounter-IDs
 * https://github.com/daviscook477/BaseMod/wiki/Event-IDs
+* https://github.com/daviscook477/BaseMod/wiki/Potion-IDs
 
 ## Installation and Requirements
 * https://github.com/daviscook477/BaseMod/wiki/Installation
 * https://github.com/daviscook477/BaseMod/wiki/Requirements
+
+## For Modders
+* https://github.com/daviscook477/BaseMod/wiki/Hooks
+* https://github.com/daviscook477/BaseMod/wiki/Examples
