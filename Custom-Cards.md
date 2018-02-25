@@ -32,8 +32,6 @@ import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import com.megacrit.cardcrawl.powers.VulnerablePower;
 
 import basemod.abstracts.CustomCard;
-import fruitymod.FruityMod;
-import fruitymod.patches.AbstractCardEnum;
 
 public class Flare
 extends CustomCard {
