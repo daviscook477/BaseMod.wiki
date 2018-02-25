@@ -14,3 +14,68 @@
 # Registering
 * `BaseMod.addCard(AbstractCard card)` (note: `CustomCard` extends `AbstractCard`).
 * `BaseMod.removeCard(AbstractCard card)` removes a card from the game (note: removing a card used by an event is currently untested/undefined behavior)
+
+# Example
+
+Let's say you wanted to create a card called `Flare` that would deal `3` damage to an enemy and apply `1` stack of vulnerable to it unupgraded and would deal `6` damage to the enemy and apply `2` stacks of vulnerable when upgraded. 
+
+If the card is going to be `RED` and have it's art located at `img/my_card_img.png` in you jar file, the following code would create this card:
+
+```java
+import com.megacrit.cardcrawl.actions.AbstractGameAction;
+import com.megacrit.cardcrawl.actions.common.ApplyPowerAction;
+import com.megacrit.cardcrawl.cards.AbstractCard;
+import com.megacrit.cardcrawl.cards.DamageInfo;
+import com.megacrit.cardcrawl.characters.AbstractPlayer;
+import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
+import com.megacrit.cardcrawl.monsters.AbstractMonster;
+import com.megacrit.cardcrawl.powers.VulnerablePower;
+
+import basemod.abstracts.CustomCard;
+import fruitymod.FruityMod;
+import fruitymod.patches.AbstractCardEnum;
+
+public class Flare
+extends CustomCard {
+    public static final String ID = "Flare";
+    public static final String NAME = "Flare";
+    public static final String DESCRIPTION = "Deal !D! damage. Apply !M! Vulnerable.";
+    public static final String IMG_PATH = "img/my_card_img.png";
+    private static final int COST = 0;
+    private static final int ATTACK_DMG = 3;
+    private static final int UPGRADE_PLUS_DMG = 3;
+    private static final int VULNERABLE_AMT = 1;
+    private static final int UPGRADE_PLUS_VULNERABLE = 1;
+    private static final int POOL = 1;
+
+    public Flare() {
+        super(ID, NAME, IMG_PATH, COST, DESCRIPTION,
+        		AbstractCard.CardType.ATTACK, AbstractCard.CardColor.RED,
+        		AbstractCard.CardRarity.UNCOMMON, AbstractCard.CardTarget.ENEMY, POOL);
+        this.magicNumber = this.baseMagicNumber = VULNERABLE_AMT;
+        this.damage=this.baseDamage = ATTACK_DMG;
+    }
+
+    @Override
+    public void use(AbstractPlayer p, AbstractMonster m) {
+    	AbstractDungeon.actionManager.addToBottom(new com.megacrit.cardcrawl.actions.common.DamageAction(m,
+				new DamageInfo(p, this.damage, this.damageTypeForTurn),
+				AbstractGameAction.AttackEffect.SLASH_DIAGONAL));
+    	AbstractDungeon.actionManager.addToBottom(new ApplyPowerAction(m, p, new VulnerablePower(m, this.magicNumber, false), this.magicNumber, true, AbstractGameAction.AttackEffect.NONE));
+    }
+
+    @Override
+    public AbstractCard makeCopy() {
+        return new Flare();
+    }
+
+    @Override
+    public void upgrade() {
+        if (!this.upgraded) {
+            this.upgradeName();
+            this.upgradeDamage(UPGRADE_PLUS_DMG);
+            this.upgradeMagicNumber(UPGRADE_PLUS_VULNERABLE);
+        }
+    }
+}
+```
