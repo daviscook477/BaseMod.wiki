@@ -1,4 +1,7 @@
 # ID List
+
+Organization is `card name / card ID`
+
 * bash / Bash
 * defend / Defend_R
 * strike / Strike_R
