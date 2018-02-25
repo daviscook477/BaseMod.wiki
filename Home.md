@@ -21,7 +21,7 @@ There are currently hooks to deal with:
 Take a look around the wiki to learn the specifics of exactly what BaseMod has to offer.
 
 ## Console and IDs that it uses
-* ://github.com/daviscook477/BaseMod/wiki/Console
+* https://github.com/daviscook477/BaseMod/wiki/Console
 * https://github.com/daviscook477/BaseMod/wiki/Card-IDs
 * https://github.com/daviscook477/BaseMod/wiki/Encounter-IDs
 * https://github.com/daviscook477/BaseMod/wiki/Event-IDs
