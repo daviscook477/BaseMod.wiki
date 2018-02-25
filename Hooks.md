@@ -43,3 +43,27 @@ BaseMod uses a subscription model to handle hooks. If you want to receive a spec
 * `void receiveEditRelics` - When you should register any relics to add or remove with `BaseMod.addRelic` and `BaseMod.removeRelic`. Do **NOT** initialize any relics or register any relics to add or remove outside of this handler. Slay the Spire needs some things to be done in certain orders and this handler ensures that happens correctly. Note that removing any relics involved in game events is **undefined behavior** currently.
 * `void receiveEditCharacters` - When you should register any characters to add or remove with `BaseMod.addCharacter` and `BaseMod.removeCharacter`. Do **NOT** initialize any characters or register any relics to add or remove outside of this handler. Slay the Spire needs some things to be done in certain orders and this handler ensures that happens correctly. Note that removing the default characters **IS NOT** supported at this time.
 * `void receiveSetUnlocks` - When you should register any custom unlocks. Note that removing any unlocks that exist in the base game won't work (it shouldn't crash but it won't do anything). Do **NOT** set up any custom unlocks outside of this handler. Slay The Spire needs some things to be done in certain orders and this handler ensures that happens correctly.
+
+# Example
+
+Here is a simple example that shows how you would go about doing something when the player draws a card. For example purposes all that is done is that it logs the card name to the console.
+
+```java
+@SpireInitializer
+public class MyMod implements PostDrawSubscriber {
+	
+        public MyMod() {
+                BaseMod.subscribeToPostDraw(this);
+        }
+
+        public static void initialize() {
+                MyMod mod = new MyMod();
+        }
+
+        @Override
+	public void receivePostDraw(AbstractCard card) {
+		logger.info("card ID: " + card.cardID + " was drawn!");
+	}
+
+}
+```
