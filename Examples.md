@@ -59,3 +59,6 @@ public class SampleMod implements PostCreateIroncladStartingRelicsSubscriber,
 	
 }
 ```
+
+# Some mods using BaseMod
+* (https://github.com/gskleres/FruityMod-StS)
