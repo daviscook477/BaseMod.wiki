@@ -113,3 +113,35 @@ public class MyCharacter extends AbstractPlayer {
 	
 }
 ```
+
+## Add to BaseMod
+
+Note that for this to work your mod must add the necessary custom color for the character like the wiki page on custom colors says.
+
+```java
+@SpireInitializer
+public class MyMod implements EditCharactersSubscriber {
+	
+        public MyMod() {
+                BaseMod.subscribeToEditCharacters(this);
+        }
+
+        public static void initialize() {
+                MyMod mod = new MyMod();
+        }
+
+        @Override
+	public void receiveEditCharacters() {
+		logger.info("begin editting characters");
+		
+		logger.info("add " + MyPlayerClassEnum.MY_PLAYER_CLASS.toString());
+		BaseMod.addCharacter(MyCharcter.class, "My Character", "character class string",
+				AbstractCardEnum.MY_CUSTOM_COLOR.toString(), "My Character",
+				MY_CHARACTER_BUTTON , MY_CHARACTER_PORTRAIT,
+				MyPlayerClassEnum.MY_PLAYER_CLASS.toString());
+		
+		logger.info("done editting characters");
+	}
+
+}
+```
