@@ -28,7 +28,7 @@ Use the `` ` `` key to open the console. This keybind can be changed in the sett
 * `gold add [amount]` gain gold
 * `gold r [amount]` lose gold
 * `info toggle` Settings.isInfo
-* `potion [pos] [id]` gain specified potion in specified slot
+* `potion [pos] [id]` gain specified potion in specified slot (0, 1, or 2)
 
 ## Relics
 * `relic add [id]` generate relic
