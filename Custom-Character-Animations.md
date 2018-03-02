@@ -24,6 +24,8 @@ Here's an example of how to load a g3dj file:
 		
 		// Now load the model by name
 		myModel = modelLoader.loadModel(Gdx.files.internal("data/seeker.g3dj"));
+
+                // Necessary to get transparent textures working - I don't know why
  		for (Material mat : myModel.materials) {
  			mat.set(new BlendingAttribute(GL20.GL_SRC_ALPHA, GL20.GL_ONE_MINUS_SRC_ALPHA));
  		}
@@ -58,4 +60,11 @@ Here's an example of how to load a g3dj file:
 			}
 
 		});
+```
+
+Code required in the `receiveModelRender(ModelBatch batch, Environment env)` function:
+
+```java
+		controller.update(Gdx.graphics.getDeltaTime());
+		batch.render(myInstance, env);
 ```
