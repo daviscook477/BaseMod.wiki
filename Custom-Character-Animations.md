@@ -15,7 +15,7 @@ Then when using fbx-conv to convert the fbx into either a g3db or g3dj file you 
 
 Here's an example of how to load a g3dj file:
 
-```
+```java
 		// Model loader needs a binary json reader to decode
 		JsonReader jsonReader = new JsonReader();
 		
