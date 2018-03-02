@@ -7,7 +7,7 @@ In Blender you should just create a bunch of textured quads with your character 
 You have to make your character quads in the xy-plane with the textures facing in the negative Z direction. Turn on `Backface Culling` in Blender so you can tell if your texture has its normals facing properly.
 
 When exporting to `fbx` from Blender, you **should** be able to leave things at default but here are the requirements:
-* scale should be `1.0`
+* scale should be `1.0` to start out, up the scale to what looks right as you test
 * `Y-up`
 * `forward: -Z`
 
