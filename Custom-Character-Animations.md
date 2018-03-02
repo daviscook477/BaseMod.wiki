@@ -2,7 +2,7 @@ To make custom character animations you need Blender and fbx-conv:
 * Blender (https://www.blender.org/)
 * fbx-conv (https://github.com/libgdx/fbx-conv)
 
-In Blender you should just create a bunch of textured quads with your character art on them. Look up some tutorial for 2d animation to see how to do this and make animations. You need these animations: (TODO list required animations for StS).
+In Blender you should just create a bunch of textured quads with your character art on them. (You need to be able to import images as planes). Look up some tutorial for 2d animation to see how to do this and make animations. You need these animations: (TODO list required animations for StS).
 
 You have to make your character quads in the xy-plane with the textures facing in the negative Z direction. Turn on `Backface Culling` in Blender so you can tell if your texture has its normals facing properly.
 
