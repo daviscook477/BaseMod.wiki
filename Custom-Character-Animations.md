@@ -13,6 +13,8 @@ When exporting to `fbx` from Blender, you **should** be able to leave things at 
 
 Then when using fbx-conv to convert the fbx into either a g3db or g3dj file you need to use the `-f` flag for flipping textures because otherwise everything will be upside down.
 
+There are two file formats that libgdx supports: `g3db` and `g3dj`. `g3db` is a binary format whereas `g3dj` is a json format. Right now we only support loading from the json format but I'll get `g3db` loading working soon enough.
+
 Here's an example of how to load a g3dj file:
 
 ```java
