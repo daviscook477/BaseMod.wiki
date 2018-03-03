@@ -19,6 +19,7 @@ Use the `` ` `` key to open the console. This keybind can be changed in the sett
 * `hand r [id]` exhaust card from hand
 * `kill all` kills all enemies in the current combat
 * `kill self` kills your character
+* `power [id] [amount]` bring up a targetting reticle to apply amount stacks of a power to either the player or an enemy
 
 ## Outside of Combat
 * `fight [name]` enter combat with the specified encounter
