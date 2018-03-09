@@ -7,7 +7,7 @@ For an example of what must be done in the constructor take a look in the exampl
 
 # Enums
 
-The base game denotes character options using the `AbstractPlayer.PlayerClass` enum so in order to add a new color to the game you must patch the enum using `ModTheSpire`'s enum patching feature in addition to registering it with **BaseMod**. Here is an example of how to do so:
+The base game denotes character options using the `AbstractPlayer.PlayerClass` enum so in order to add a new character to the game you must patch the enum using `ModTheSpire`'s enum patching feature in addition to registering it with **BaseMod**. Here is an example of how to do so:
 
 ```java
 import com.evacipated.cardcrawl.modthespire.lib.SpireEnum;
@@ -22,6 +22,11 @@ public class MyPlayerClassEnum {
 }
 
 ```
+
+# Requirements
+1. (prereq) Register a new custom color with BaseMod for the player - take a look here to see how (https://github.com/daviscook477/BaseMod/wiki/Custom-Card-Colors)
+2. Define a custom player class
+3. Register the custom player with BaseMod
 
 # API
 `addCharacter(Class characterClass, String titleString, String classString, String color, String selectText, String selectButton, String portrait, String characterID)`
