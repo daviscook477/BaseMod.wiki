@@ -62,3 +62,4 @@ public class SampleMod implements PostCreateIroncladStartingRelicsSubscriber,
 * (https://github.com/GraysonnG/BlackMageMod)
 * (https://github.com/ShikiSeiren/NecroMod)
 * (https://github.com/t-larson/ColoredMap)
+* (https://github.com/twanvl/sts-hybrid-character)
