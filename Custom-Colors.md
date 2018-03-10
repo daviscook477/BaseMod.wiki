@@ -17,6 +17,9 @@ public class AbstractCardEnum {
 }
 ```
 
+# How to Use
+In addition to defining a patch to the `CardColor` enum you will need to register the custom color with BaseMod so it can properly implement the rest of the features related to that color. For example you'll need to specify a path to the energyOrb and to the card backgrounds. To do this you will call the `addColor` method detailed in the `API` section of this wiki page. However it is **very important** that `addColor` is called in your `@SpireInitializer` method. Do not call it in `postInitialize` or any of your other hooks.
+
 # API
 `addColor(String color, Color bgColor, Color backColor, Color frameColor, Color frameOutlineColor, Color descBoxColor, Color trailVfxColor, Color glowColor, String attackBg, String skillBg, String powerBg, String energyOrb, String attackBgPortrait, String skillBgPortrait, String powerBgPortrait, String energyOrbPortrait)`
 
