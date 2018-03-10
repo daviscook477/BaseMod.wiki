@@ -29,6 +29,8 @@ public class MyPlayerClassEnum {
 3. Register the custom player with BaseMod
 
 # API
+Note that `addCharacter` should only be called in the `receiveEditCharacters` callback of `EditCharactersSubscriber`.
+
 `addCharacter(Class characterClass, String titleString, String classString, String color, String selectText, String selectButton, String portrait, String characterID)`
 * `characterClass` - the actual `Class` for your character (instance of `java.lang.Class`) (obtainable by `MyCharacter.class`)
 * `titleString` - the name of your character, e.g. `My Character`
