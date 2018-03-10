@@ -62,31 +62,31 @@ import com.megacrit.cardcrawl.screens.CharSelectInfo;
 import com.megacrit.cardcrawl.unlock.UnlockTracker;
 
 public class MyCharacter extends AbstractPlayer {
-	public static final int ENERGY_PER_TURN = 3;
-	public static final String MY_CHARACTER_SHOULDER_2 = "img/char/shoulder2.png";
-        public static final String MY_CHARACTER_SHOULDER_1 = "img/char/shoulder1.png";
-	public static final String MY_CHARACTER_CORPSE = "img/char/corpse.png";
-        public static final String MY_CHARACTER_SKELETON_ATLAS = "img/char/skeleton.atlas";
-        public static final String MY_CHARACTER_SKELETON_JSON = "img/char/skeleton.json";
+	public static final int ENERGY_PER_TURN = 3; // how much energy you get every turn
+	public static final String MY_CHARACTER_SHOULDER_2 = "img/char/shoulder2.png"; // campfire pose
+        public static final String MY_CHARACTER_SHOULDER_1 = "img/char/shoulder1.png"; // another campfire pose
+	public static final String MY_CHARACTER_CORPSE = "img/char/corpse.png"; // dead corpse
+        public static final String MY_CHARACTER_SKELETON_ATLAS = "img/char/skeleton.atlas"; // spine animation atlas
+        public static final String MY_CHARACTER_SKELETON_JSON = "img/char/skeleton.json"; // spine animation json
 
 	public MyCharacter (String name, PlayerClass chonseClass) {
 		super(name, setClass);
 		
-		this.dialogX = (this.drawX + 0.0F * Settings.scale);
-		this.dialogY = (this.drawY + 220.0F * Settings.scale);
+		this.dialogX = (this.drawX + 0.0F * Settings.scale); // set location for text bubbles
+		this.dialogY = (this.drawY + 220.0F * Settings.scale); // you can just copy these values
 		
-		initializeClass(null, MY_CHARACTER_SHOULDER_2,
+		initializeClass(null, MY_CHARACTER_SHOULDER_2, // required call to load textures and setup energy/loadout
 				MY_CHARACTER_SHOULDER_1,
 				MY_CHARACTER_CORPSE, 
 				getLoadout(), 20.0F, -10.0F, 220.0F, 290.0F, new EnergyManager(ENERGY_PER_TURN));
 		
-		loadAnimation(MY_CHARACTER_SKELETON_ATLAS, MY_CHARCTER_SKELETON_JSON, 1.0F);
+		loadAnimation(MY_CHARACTER_SKELETON_ATLAS, MY_CHARCTER_SKELETON_JSON, 1.0F); // if you're using modified versions of base game animations or made animations in spine make sure to include this bit and the following lines
 		
 		AnimationState.TrackEntry e = this.state.setAnimation(0, "animation", true);
 		e.setTime(e.getEndTime() * MathUtils.random());
 	}
 
-	public static ArrayList<String> getStartingDeck() {
+	public static ArrayList<String> getStartingDeck() { // starting deck 'nuff said
 		ArrayList<String> retVal = new ArrayList<>();
 		retVal.add("MyCard0");
 		retVal.add("MyCard0");
@@ -100,7 +100,7 @@ public class MyCharacter extends AbstractPlayer {
 		return retVal;
 	}
 	
-	public static ArrayList<String> getStartingRelics() {
+	public static ArrayList<String> getStartingRelics() { // starting relics - also simple
 		ArrayList<String> retVal = new ArrayList<>();
 		retVal.add("MyRelic");
 		UnlockTracker.markRelicAsSeen("MyRelic");
@@ -112,7 +112,7 @@ public class MyCharacter extends AbstractPlayer {
         public static final int STARTING_GOLD = 99;
         public static final int HAND_SIZE = 5;
 
-	public static CharSelectInfo getLoadout() {
+	public static CharSelectInfo getLoadout() { // the rest of the character loadout so includes your character select screen info plus hp and starting gold
 		return new CharSelectInfo("My Character", "My character is a person from the outer worlds. He makes magic stuff happen.",
 				STARTING_HP, MAX_HP, STARTING_GOLD, HAND_SIZE,
 			MyPlayerClassEnum.MY_PLAYER_CLASS, getStartingRelics(), getStartingDeck(), false);
