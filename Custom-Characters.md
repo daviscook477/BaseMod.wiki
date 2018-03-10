@@ -24,7 +24,7 @@ public class MyPlayerClassEnum {
 ```
 
 # Requirements
-1. (prereq) Register a new custom color with BaseMod for the player - take a look here to see how (https://github.com/daviscook477/BaseMod/wiki/Custom-Card-Colors)
+1. (prereq) Register a new custom color with BaseMod for the player - take a look here to see how (https://github.com/daviscook477/BaseMod/wiki/Custom-Colors)
 2. Define a custom player class
 3. Register the custom player with BaseMod
 
