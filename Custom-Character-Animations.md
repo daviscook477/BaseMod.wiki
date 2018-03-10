@@ -15,6 +15,8 @@ Then when using fbx-conv to convert the fbx into either a g3db or g3dj file you 
 
 There are two file formats that libgdx supports: `g3db` and `g3dj`. `g3db` is a binary format whereas `g3dj` is a json format. Right now we only support loading from the json format but I'll get `g3db` loading working soon enough.
 
+Take a look at (https://github.com/gskleres/FruityMod-StS) to see an example of how to get the character to use these files once you've made them. This feature isn't particularly well supported yet so hop on the StS discord on the `unsupported-modding` channel if you need help with it.
+
 Here's an example of how to load a g3dj file:
 
 ```java
