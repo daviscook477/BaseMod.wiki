@@ -157,8 +157,7 @@ public class ShadowStrike extends CustomCardWithRender {
 	}
 
 }
-
-
+```
 # Note about Inspect View
 
 In the Card Library screen in the Compendium there is an inspect view that brings up a larger version of your card. This is found automatically based off of the original image location by adding a `_p` to the name. This art should have size 500px x 380px. An example of how the name changes works is `img/my_card.png` becomes `img/my_card_p.png`.
