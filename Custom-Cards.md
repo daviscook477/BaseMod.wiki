@@ -2,7 +2,7 @@
 `CustomCard(String id, String name, String img, int cost, String rawDescription, CardType type, CardColor color, CardRarity rarity, CardTarget target, int cardPool)`
 * `id` - the card id
 * `name` - the name of the card
-* `img` - the path to the img for this card (image path starts at the root of your `jar`) (250px x 190px)
+* `img` - the path to the img for this card (image path starts at the root of your `jar`) (250px x 190px); the path to your larger version of the img (500 x 380p) should be img + "_p" so if img is "my_card.png" then the portrait version should be at "my_card_p.png"
 * `cost` - the energy cost of the card
 * `rawDescription` - the description for the card
 * `type` - the card type, e.g. `ATTACK`, `SKILL`, `POWER`
@@ -12,6 +12,8 @@
 * `cardPool` - the card pool (this actually does nothing but the game requires it so just set it to `1`)
 
 # Registering
+In order to use the methods below to add or remove cards you must implement `EditCardsSubscriber` and then override the `receiveEditCards` method. Inside that method is when you should add or remove cards.
+
 * `BaseMod.addCard(AbstractCard card)` (note: `CustomCard` extends `AbstractCard`).
 * `BaseMod.removeCard(AbstractCard card)` removes a card from the game (note: removing a card used by an event is currently untested/undefined behavior)
 
