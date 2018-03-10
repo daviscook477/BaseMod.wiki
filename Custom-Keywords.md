@@ -2,7 +2,7 @@
 In the base base game keywords are things like "Block", "Retain", "Weak", "Vulnerable", etc... that are highlighted and have tooltip information associated with them.
 
 # API
-`addKeyword(String[] names, String description)` - only call this in the EditKeywordsSubscriber callback or else your keywords might not be initialized properly
+`addKeyword(String[] names, String description)` - only call this in the `receiveEditKeywords` callback that you get from `EditKeywordsSubscriber` or else your keywords might not be initialized properly
 
 * `names` - this should be an array of similar words to the word you want. `(kinda like this {"Block", "Blocks"})`
 * `description` - this should be the description for the keyword
