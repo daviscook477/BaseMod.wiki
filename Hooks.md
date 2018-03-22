@@ -2,7 +2,13 @@
 
 BaseMod uses a subscription model to handle hooks. If you want to receive a specific hook you `subscribeTo` it and if you want to stop receiving the event you `unsubscribeFrom` it.
 
-## Subscription Example
+## New Subscription Example
+* `BaseMod.subscribe(this)` where `this` is an instance of some subscriber, this method will subscribe `this` to **all** hooks it implements subscribers for.
+* `BaseMod.unsubscribe(this)` where `this` is an instance of some subscriber, this method will unsubscribe `this` from **all** hooks it implements subscribers for.
+* `BaseMod.subscribe(this, Class<? extends ISubscriber> toAddClass) where `this` is an instance of some subscriber, this method will subscribe `this` to **only** the `toAddClass` hook.
+* `BaseMod.unsubscribe(this, Class<? extends ISubscriber> toRemoveClass) where `this` is an instance of some subscriber, this method will unsubscribe `this` from **only** the `toRemoveClass` hook.
+
+## Old Subscription Example (Deprecated API)
 * `BaseMod.subscribeTo...(this)`
 * `BaseMod.unsubscribeFrom...(this)`
 
@@ -58,7 +64,7 @@ Here is a simple example that shows how you would go about doing something when 
 public class MyMod implements PostDrawSubscriber {
 	
         public MyMod() {
-                BaseMod.subscribeToPostDraw(this);
+                BaseMod.subscribe(this);
         }
 
         public static void initialize() {
