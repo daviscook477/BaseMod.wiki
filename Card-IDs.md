@@ -2,6 +2,8 @@
 
 Organization is `card name / card ID`
 
+## The Ironclad
+
 * bash / Bash
 * defend / Defend_R
 * strike / Strike_R
@@ -78,3 +80,5 @@ Organization is `card name / card ID`
 * offering / Offering
 * reaper / Reaper
 ### Credit goes to polynomnom (https://github.com/polynomnom)
+
+## The Silent
