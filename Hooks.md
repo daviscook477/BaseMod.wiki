@@ -12,6 +12,9 @@ BaseMod uses a subscription model to handle hooks. If you want to receive a spec
 * `BaseMod.subscribeTo...(this)`
 * `BaseMod.unsubscribeFrom...(this)`
 
+## UnsubscribeLater
+Sometimes you need to unsubscribe from an event after it's triggered once. Maybe you only want to listen for the first time a card is played or the first time a dungeon is set up. In that case you're going to want to `unsubscribe` from a hook **in** the callback method for the hook. However if you were to directly call `BaseMod.unsubscribe` in your `receiveSomeReallyCoolEvent` method you will throw a `ConcurrentModificationException` which is what happens in Java when you try and modify a list at the same time it is being iterated over. To avoid this exception you need to use `BaseMod.unsubscribeLater` which will register your subscriber to be unsubscribed **after** the bit of code that could throw the exception.
+
 # List of Hooks
 
 ## Cards
