@@ -23,7 +23,7 @@ Use the `` ` `` key to open the console. This keybind can be changed in the sett
 
 ## Outside of Combat
 * `fight [name]` enter combat with the specified encounter
-* `event [name]` start event with the specified name - this will crash if you get the name wrong - you have been warned
+* `event [name]` start event with the specified name
 
 ## Anytime
 * `gold add [amount]` gain gold
