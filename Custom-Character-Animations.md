@@ -1,3 +1,16 @@
+# Spriter Animations (by https://github.com/kiooeht)
+
+Get **Spriter** from https://brashmonkey.com/ and use it to create your animation. This will require having your character model split up into separate textures so you can move them about individually and some knowledge of skeletal animation. Try taking a look on youtube for "spriter tutorial". This is the official tutorial playlist from BrashMonkey https://www.youtube.com/playlist?list=PL8Vej0NhCcI5sxOT64-Z31LW59VUyAVfr. Once you've made your spriter file export it and copy it to the resources directory for your mod. Then when defining your class that **extends** `CustomPlayer` when you make your call to `super` you will want to use this constructor:
+
+```Java
+	public CustomPlayer(String name, PlayerClass playerClass, String[] orbTextures, String orbVfxPath, float[] layerSpeeds, AbstractAnimation animation)
+```
+
+For the `animation` parameter you will want to pass an instance of `basemod.animations.SpriterAnimation` which has a very simple constructor: `public SpriterAnimation(String filepath)`. Simply pass the path to your spriter file to the `SpriterAnimation` constructor and you should be all set to be using animations made in **Spriter**.
+
+
+# G3DJ Animations (Old, Difficult to use, and has a Performance Hit)
+
 To make custom character animations you need Blender and fbx-conv:
 * Blender (https://www.blender.org/)
 * fbx-conv (https://github.com/libgdx/fbx-conv)
