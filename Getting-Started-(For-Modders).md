@@ -61,6 +61,7 @@ public class ExampleMod {
     }
 
 }
+```
 
 Note: If Eclipse can't find `@SpireInitializer` you may have to go through the **Dependencies** step again since Eclipse seems to reset it when you changes source folders.
 
@@ -116,6 +117,8 @@ public class ExampleMod implements PostExhaustSubscriber,
 ```
 
 ## Mod Logic
+
+```
 package example_mod;
 
 import com.evacipated.cardcrawl.modthespire.lib.SpireInitializer;
@@ -165,3 +168,4 @@ public class ExampleMod implements PostExhaustSubscriber,
 	}
 	
 }
+```
