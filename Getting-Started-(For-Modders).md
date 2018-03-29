@@ -118,7 +118,7 @@ public class ExampleMod implements PostExhaustSubscriber,
 
 ## Mod Logic
 
-```
+```Java
 package example_mod;
 
 import com.evacipated.cardcrawl.modthespire.lib.SpireInitializer;
