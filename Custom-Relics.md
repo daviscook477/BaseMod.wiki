@@ -9,6 +9,8 @@ To add or remove relics you need to put your relic manipulation code inside the 
 The `CustomRelic` class can be extended to make relics easier. It handles loading the texture for you (if you extend AbstractRelic you need to setup a workaround to load the texture). The constructor is:
 * `CustomRelic(String id, Texture texture, RelicTier tier, LandingSound sfx)`
 
+The size of the relic texture should be `128x128px` with the relic image itself only occupying the center ~48 to 64px box. The rest of the texture should be completely transparent.
+
 # Example
 Here's an example of how you could add a relic that gives the player max hp when they pick it up
 
