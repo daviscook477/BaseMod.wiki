@@ -32,9 +32,9 @@ Sometimes you need to unsubscribe from an event after it's triggered once. Maybe
 ## Gameplay
 * `void receivePostInitialize()` - One time only, at the end of `CardCrawlGame.initialize()`.
 * `void receivePostDungeonInitialize()` - After dungeon initialization completes.
-* `boolean receiveStartAct()` - After a new act is started.
+* `boolean receiveStartAct()` - After a new act is started - only occurs when the player transitions between acts **OR** starts a new game and begins the Exordium act.
 * `boolean receivePostCampfire()` - After a campfire action is performed. Returning false will allow another action to be performed.
-* `void receivePreStartGame()` - When starting a new game, before generating/loading the player.
+* `void receivePreStartGame()` - When starting a new game or continuing, before generating/loading the player.
 * `void receiveStartGame()` - When starting a new game or continuing, after generating/loading the player and before dungeon generation.
 * `void receivePreUpdate()` - Immediately after input is read.
 * `void receivePostUpdate()` - Immediately before input is disposed.
