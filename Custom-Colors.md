@@ -12,13 +12,13 @@ import com.megacrit.cardcrawl.cards.AbstractCard;
 public class AbstractCardEnum {
 
 	@SpireEnum
-	public static AbstractCard.CardColor MY_CUSTOM_COLOR;
+	public static AbstractCard.CardColor MOD_NAME_COLOR;
 	
 }
 ```
 
 # How to Use
-In addition to defining a patch to the `CardColor` enum you will need to register the custom color with BaseMod so it can properly implement the rest of the features related to that color. For example you'll need to specify a path to the energyOrb and to the card backgrounds. To do this you will call the `addColor` method detailed in the `API` section of this wiki page. However it is **very important** that `addColor` is called in your `@SpireInitializer` method. Do not call it in `postInitialize` or any of your other hooks.
+In addition to defining a patch to the `CardColor` enum you will need to register the custom color with BaseMod so it can properly implement the rest of the features related to that color. For example you'll need to specify a path to the energyOrb and to the card backgrounds. To do this you will call the `addColor` method detailed in the `API` section of this wiki page. However it is **very important** that `addColor` is called in your `@SpireInitializer` method. Do not call it in `postInitialize` or any of your other hooks. Generally you want to prefix your color with your mods name so that in case you are using the same color as someone else you won't run into unexpected compatibility problems.
 
 # API
 `addColor(String color, Color bgColor, Color backColor, Color frameColor, Color frameOutlineColor, Color descBoxColor, Color trailVfxColor, Color glowColor, String attackBg, String skillBg, String powerBg, String energyOrb, String attackBgPortrait, String skillBgPortrait, String powerBgPortrait, String energyOrbPortrait)`
