@@ -161,3 +161,21 @@ public class ShadowStrike extends CustomCardWithRender {
 # Note about Inspect View
 
 In the Card Library screen in the Compendium there is an inspect view that brings up a larger version of your card. This is found automatically based off of the original image location by adding a `_p` to the name. This art should have size 500px x 380px. An example of how the name changes works is `img/my_card.png` becomes `img/my_card_p.png`.
+
+# Per-Card Energy Cost Orbs
+
+When using CustomCardWithRender you can change the energy cost orb per card. For example if you wanted the orb to turn green when the card is ready to be played, or simply if you want the card to have a special orb because it is super rare.
+
+`CustomCardWithRender.setOrbTexture(String orbSmallString, String orbLargeString)`
+
+# Example of how to use setOrbTexture
+
+This is called in the constructor but it should work outside of the constructor as well.
+
+```Java
+public SuperRareCard(){
+    super(id, name, img, bgTexture, bgTexture_p, cost, rawDescription, type, color, rarity, target, cardPool);
+
+    this.setOrbTexture("img/cards/small/orb-super-rare.png", "img/cards/portrait/orb-super-rare.png");
+}
+```
