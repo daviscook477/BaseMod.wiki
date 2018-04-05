@@ -11,17 +11,18 @@
 * `target` - the type of target for the card, e.g. does it target `ENEMY`, `ALL_ENEMIES`, `SELF`, etc...
 * `cardPool` - the card pool (this actually does nothing but the game requires it so just set it to `1`)
 
-## Custom Per-Card Card Frame.
+## Custom Per-Card Textures
+The following methods can be called in the constructor, however, if you want to change the texture later you can call these at any point to change the texture.
+
+### Card Background.
 `setBackgroundTexture(String smallTexturePath, String largeTexturePath)`
 * `smallTexturePath` - the path to the texture (512 x 512p).
 * `largeTexturePath` - the path to the inspect view texture (1024 x 1024p).
-
-## Custom Per-Card Energy Orb.
+### Card Energy Orb.
 `setOrbTexture(String smallTexturePath, String largeTexturePath)`
 * `smallTexturePath` - the path to the orb texture (512 x 512p).
 * `largeTexturePath` - the path to the inspect view orb texture (164 x 164p).
-
-## Custom Per-Card Rarity Banner.
+### Card Rarity Banner.
 `setBannerTexture(String smallTexturePath, String largeTexturePath)`
 * `smallTexturePath` - the path to the texture (512 x 512p).
 * `largeTexturePath` - the path to the inspect view texture (1024 x 1024p).
