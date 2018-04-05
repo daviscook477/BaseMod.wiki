@@ -70,6 +70,12 @@ extends CustomCard {
         		AbstractCard.CardRarity.UNCOMMON, AbstractCard.CardTarget.ENEMY, POOL);
         this.magicNumber = this.baseMagicNumber = VULNERABLE_AMT;
         this.damage=this.baseDamage = ATTACK_DMG;
+        
+        this.setBackgroundTexture("img/custom_background_small.png", "img/custom_background_large.png");
+
+        this.setOrbTexture("img/custom_orb_small.png", "img/custom_orb_large.png");
+
+        this.setBannerTexture("img/custom_banner_large.png", "img/custom_banner_large.png");
     }
 
     @Override
