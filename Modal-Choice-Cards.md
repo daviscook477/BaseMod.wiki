@@ -62,12 +62,11 @@ public class ModalTest extends CustomCard implements ModalChoice.Callback
     public static final String NAME = "Modal Test";
     public static final String DESCRIPTION = "Choose Red, Green, or Colorless. NL Gain a random card of that color.";
     private static final int COST = 0;
-    private static final int POOL = 1;
     private ModalChoice modal;
 
     public ModalTest()
     {
-        super(ID, NAME, null, COST, DESCRIPTION, CardType.SKILL, CardColor.COLORLESS, CardRarity.BASIC, CardTarget.NONE, POOL);
+        super(ID, NAME, null, COST, DESCRIPTION, CardType.SKILL, CardColor.COLORLESS, CardRarity.BASIC, CardTarget.NONE);
 
         modal = new ModalChoiceBuilder()
                 .setCallback(this) // Sets callback of all the below options to this
@@ -95,7 +94,7 @@ public class ModalTest extends CustomCard implements ModalChoice.Callback
 
     // This is called when one of the option cards us chosen
     @Override
-    public void optionSelected(int i)
+    public void optionSelected(AbstractPlayer p, AbstractMonster m, int i)
     {
         CardColor color;
         switch (i) {
