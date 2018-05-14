@@ -1,5 +1,5 @@
 # CustomCard Constructor
-`CustomCard(String id, String name, String img, int cost, String rawDescription, CardType type, CardColor color, CardRarity rarity, CardTarget target, int cardPool)`
+`CustomCard(String id, String name, String img, int cost, String rawDescription, CardType type, CardColor color, CardRarity rarity, CardTarget target)`
 * `id` - the card id
 * `name` - the name of the card
 * `img` - the path to the img for this card (image path starts at the root of your `jar`) (250px x 190px); the path to your larger version of the img (500 x 380p) should be img + "_p" so if img is "my_card.png" then the portrait version should be at "my_card_p.png"
@@ -9,7 +9,6 @@
 * `color` - the color of the card; base game options are `RED`, `GREEN`, `COLORLESS`, `CURSE`, `STATUS` however you can use custom colors here too
 * `rarity` - the card rarity, e.g. `COMMON`, `UNCOMMON`, `RARE`
 * `target` - the type of target for the card, e.g. does it target `ENEMY`, `ALL_ENEMIES`, `SELF`, etc...
-* `cardPool` - the card pool (this actually does nothing but the game requires it so just set it to `1`)
 
 ## Custom Per-Card Textures
 The following methods can be called in the constructor, however, if you want to change the texture later you can call these at any point to change the texture.
@@ -62,12 +61,11 @@ extends CustomCard {
     private static final int UPGRADE_PLUS_DMG = 3;
     private static final int VULNERABLE_AMT = 1;
     private static final int UPGRADE_PLUS_VULNERABLE = 1;
-    private static final int POOL = 1;
 
     public Flare() {
         super(ID, NAME, IMG_PATH, COST, DESCRIPTION,
         		AbstractCard.CardType.ATTACK, AbstractCard.CardColor.RED,
-        		AbstractCard.CardRarity.UNCOMMON, AbstractCard.CardTarget.ENEMY, POOL);
+        		AbstractCard.CardRarity.UNCOMMON, AbstractCard.CardTarget.ENEMY);
         this.magicNumber = this.baseMagicNumber = VULNERABLE_AMT;
         this.damage=this.baseDamage = ATTACK_DMG;
         
