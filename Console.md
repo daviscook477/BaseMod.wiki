@@ -27,7 +27,7 @@ Use the `` ` `` key to open the console. This keybind can be changed in the sett
 
 ## Anytime
 * `gold add [amount]` gain gold
-* `gold remove [amount]` lose gold
+* `gold lose [amount]` lose gold
 * `info toggle` Settings.isInfo
 * `potion [pos] [id]` gain specified potion in specified slot (0, 1, or 2)
 * `hp add [amount]` heal amount
