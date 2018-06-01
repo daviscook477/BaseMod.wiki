@@ -28,12 +28,18 @@ Most Card IDs are the exact same as their name, spaces and all (eg. The card ID 
 |-|-|
 | Defend | Defend_B |
 | Strike | Strike_B |
+| Auto-Shields | Auto Shields |
+| Boot Sequence | BootSequence |
+| Claw | Gash |
+| Lock-On | Lockon |
+| Overclock | Steam Power |
+| Recursion | Redo |
 
 ### Colorless
 
 | Name | ID |
 |-|-|
-
+| Apparition | Ghostly |
 
 ### Status Cards
 All status cards have IDs that match their names
@@ -43,4 +49,3 @@ All status cards have IDs that match their names
 | Name | ID |
 |-|-|
 | Ascender's Bane| AscendersBane |
-| Strike | Strike_R |
