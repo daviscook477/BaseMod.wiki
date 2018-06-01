@@ -1,5 +1,5 @@
 ## Standard Relic IDs
-Most Relic IDs are the same as their name, spaces and all (eg. The Relic ID for `Anchor` is `Anchor`, and the Relic ID of `Thread and Needle` is `Thread and Needle`).
+Most Relic IDs are exactly the same as their name, spaces and all (eg. The Relic ID for `Anchor` is `Anchor`, and the Relic ID of `Thread and Needle` is `Thread and Needle`).
 
 ## Nonstandard Relic IDs
 
@@ -13,3 +13,6 @@ Most Relic IDs are the same as their name, spaces and all (eg. The Relic ID for 
 | Snecko Skull   | Snake Skull     |
 | Gold Plated Cables | Cables      |
 | Data Disk      | DataDisk        |
+| The Boot       | Boot            |
+| Self-Forming Clay | Self Forming Clay |
+| Waffle         | Lee's Waffle    |
