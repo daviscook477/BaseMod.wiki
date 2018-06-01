@@ -19,6 +19,7 @@ Most Card IDs are the exact same as their name, spaces and all (eg. The card ID 
 | Strike | Strike_G |
 | Alchemize | Venomology |
 | Nightmare | Night Terror |
+| Well-Laid Plans | Well Laid Plans |
 | Wraith Form | Wraith Form v2 |
 
 ### The Defect
@@ -28,3 +29,18 @@ Most Card IDs are the exact same as their name, spaces and all (eg. The card ID 
 | Defend | Defend_B |
 | Strike | Strike_B |
 
+### Colorless
+
+| Name | ID |
+|-|-|
+
+
+### Status Cards
+All status cards have IDs that match their names
+
+### Curses
+
+| Name | ID |
+|-|-|
+| Ascender's Bane| AscendersBane |
+| Strike | Strike_R |
