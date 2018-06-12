@@ -5,8 +5,8 @@ BaseMod uses a subscription model to handle hooks. If you want to receive a spec
 ## New Subscription Example
 * `BaseMod.subscribe(this)` where `this` is an instance of some subscriber, this method will subscribe `this` to **all** hooks it implements subscribers for.
 * `BaseMod.unsubscribe(this)` where `this` is an instance of some subscriber, this method will unsubscribe `this` from **all** hooks it implements subscribers for.
-* `BaseMod.subscribe(this, Class<? extends ISubscriber> toAddClass) where `this` is an instance of some subscriber, this method will subscribe `this` to **only** the `toAddClass` hook.
-* `BaseMod.unsubscribe(this, Class<? extends ISubscriber> toRemoveClass) where `this` is an instance of some subscriber, this method will unsubscribe `this` from **only** the `toRemoveClass` hook.
+* `BaseMod.subscribe(this, Class<? extends ISubscriber> toAddClass)` where `this` is an instance of some subscriber, this method will subscribe `this` to **only** the `toAddClass` hook.
+* `BaseMod.unsubscribe(this, Class<? extends ISubscriber> toRemoveClass)` where `this` is an instance of some subscriber, this method will unsubscribe `this` from **only** the `toRemoveClass` hook.
 
 ## Old Subscription Example (Deprecated API)
 * `BaseMod.subscribeTo...(this)`
