@@ -1,4 +1,3 @@
-# Decompiling Your Game
 Decompiling the game will allow you to (essentially) look at the game's source code. This isn't necessary for modding if you only use BaseMod's subscription system. However, it is a very useful tool for
 
 * Figuring out how different classes in the game work
