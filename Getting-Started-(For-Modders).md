@@ -3,22 +3,7 @@ Note that this guide is for **Windows** users. If you're using OS X or Linux mos
 
 **Slay The Spire** is written in **Java**. So you'll need some prior experience using the **Java Programming Language** or be willing to learn. This tutorial will use three tools you'll need to download:
 1. The Eclipse IDE: [link](https://www.eclipse.org/downloads/download.php?file=/oomph/epp/oxygen/R2/eclipse-inst-win64.exe)
-2. The JD-GUI Java Decompiler: [link](http://jd.benow.ca/) - click the download tab and then grab the `.jar` version which will look something like `jd-gui-1.4.0.jar`
-We will be using Eclipse as our development environment for creating the mod and we will use JD-GUI as a way to read a decompiled version of the game's source code.
-3. Maven: [link](https://maven.apache.org/download.cgi)
-
-## Decompiling your game
-Decompiling the game will allow you to (essentially) look at the game's source code. This isn't necessary for modding if you only use BaseMod's subscription system. However, it is a very useful tool for
-
-* Figuring out how different classes in the game work
-* Figuring out where BaseMod's hooks are and when they are called
-* Doing any modding beyond what BaseMod currently provides
-
-Follow these steps to decompile the game:
-
-1. Launch JD-GUI with `jd-gui.exe` and then when it prompts you to find a jar to decompile go ahead and navigate to your **Slay The Spire** folder and select `desktop-1.0.jar`. If it does not automatically prompt you go to *File* -> *Open File...* ![Open File Image](https://raw.githubusercontent.com/daviscook477/BaseMod/master/github_resources/wiki/decompile_open.png)
-2. This will open a view in which you can look at the decompiled source code.
-3. Click *File* -> *Save All Sources* and save everything as `desktop-1.0.jar.src.zip` wherever you are going to be doing your modding. The output will be a `zip` file which you will then have to unzip to access all of the source code (note that it is not actual source code - just reconstructed source code by the decompiler). ![Save All Sources Image](https://raw.githubusercontent.com/daviscook477/BaseMod/master/github_resources/wiki/decompile_save_all.png)
+2. Maven: [link](https://maven.apache.org/download.cgi)
 
 ## Modding tools
 In order to do modding for **Slay The Spire** you're absolutely going to need **ModTheSpire** [link](https://github.com/kiooeht/ModTheSpire/releases). It's also recommended that you download **BaseMod** to have access to an easier modding API [link](https://github.com/daviscook477/BaseMod/releases).
@@ -201,3 +186,6 @@ public class ExampleMod implements PostExhaustSubscriber,
 	
 }
 ```
+
+## Decompile Your Game
+Follow [this guide](https://github.com/daviscook477/BaseMod/wiki/Decompiling-Your-Game) to decompile Slay The Spire to (essentially) look at the game's source code.
