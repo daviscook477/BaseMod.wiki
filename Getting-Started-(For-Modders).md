@@ -189,3 +189,6 @@ public class ExampleMod implements PostExhaustSubscriber,
 
 ## Decompile Your Game
 Follow [this guide](https://github.com/daviscook477/BaseMod/wiki/Decompiling-Your-Game) to decompile Slay The Spire to (essentially) look at the game's source code.
+
+## Troubleshooting
+Having problems? Check out this [troubleshooting guide](https://github.com/daviscook477/BaseMod/wiki/Troubleshooting)
