@@ -35,14 +35,14 @@ SlayTheSpire/
         Mod2.jar
     desktop-1.0.jar
     ModTheSpire.jar
-    MTS.cmd (if on a pc)
-    MTS.sh (if on a mac)
+    MTS.cmd (if on PC)
+    MTS.sh (if on Linux)
     ...
 ```
 
 ### Are you starting the game with the script?
 
-Start Slay the Spire with `MTS.cmd` if you are playing on a pc and `MTS.sh` if you are playing on a mac
+Start Slay the Spire with `MTS.cmd` if you are playing on PC and `MTS.sh` if you are playing on Linux.
 
 ## Developing Mods
 
