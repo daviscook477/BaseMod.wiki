@@ -33,13 +33,15 @@ Now that you have created your event, you will want to add that event to one of 
 All you need to do is call this method in receivePostInitialize: 
 
 `BaseMod.addEvent(String eventID, Class<? extends AbstractEvent> class, BaseMod.EventPool pool)`
+* `eventID` : The ID of the event. This should be the same as in your eventStrings.json
+* `class` : The class of the event you are adding.
+* `pool` : The event pool you want to stick your event in (THE_EXORDIUM, THE_CITY, THE_BEYOND, ALL)
 
 A quick example using the method above would be:
 
 ```java
 @Override
 public void receivePostInitialize() {
-    // BaseMod has 4 event pools to choose from: (THE_EXORDIUM, THE_CITY, THE_BEYOND, ALL)
     BaseMod.addEvent(MyFirstEvent.ID, MyFirstEvent.class, BaseMod.EventPool.ALL);
 }
 ```
