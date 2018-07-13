@@ -34,7 +34,7 @@ Use the `` ` `` key to open the console. This keybind can be changed in the sett
 * `hp remove [amount]` hp loss
 * `maxhp add [amount]` gain max hp
 * `maxhp remove [amount]` lose max hp
-
+* `debug [true/false]` sets `Settings.isDebug`
 ## Relics
 * `relic add [id]` generate relic
 * `relic list` logs all relic pools
