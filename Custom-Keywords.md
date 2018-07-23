@@ -4,7 +4,7 @@ In the base base game keywords are things like "Block", "Retain", "Weak", "Vulne
 # API
 `addKeyword(String[] names, String description)` - only call this in the `receiveEditKeywords` callback that you get from `EditKeywordsSubscriber` or else your keywords might not be initialized properly
 
-* `names` - this should be an array of similar words to the word you want. `(kinda like this {"Block", "Blocks"})`
+* `names` - this should be an array of similar words to the word you want. `(kinda like this {"block", "blocks"})`
 * `description` - this should be the description for the keyword
 
 # Example
