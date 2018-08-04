@@ -15,7 +15,7 @@ Use the `` ` `` key to open the console. This keybind can be changed in the sett
 * `energy inf` toggles infinite energy
 * `energy remove [amount]` lose energy
 * `hand add [id] {cardcount} {upgrades}` add card to hand with (optional: integer # of times to add the card) (optional: integer # of upgrades)
-* `hand remove` all exhaust entire hand
+* `hand remove all` exhaust entire hand
 * `hand remove [id]` exhaust card from hand
 * `kill all` kills all enemies in the current combat
 * `kill self` kills your character
