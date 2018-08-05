@@ -114,7 +114,7 @@ public class MyCharacter extends AbstractPlayer {
 
 	public static CharSelectInfo getLoadout() { // the rest of the character loadout so includes your character select screen info plus hp and starting gold
 		return new CharSelectInfo("My Character", "My character is a person from the outer worlds. He makes magic stuff happen.",
-				STARTING_HP, MAX_HP, STARTING_GOLD, HAND_SIZE,
+				STARTING_HP, MAX_HP, ORB_SLOTS, STARTING_GOLD, HAND_SIZE,
 			MyPlayerClassEnum.MY_PLAYER_CLASS, getStartingRelics(), getStartingDeck(), false);
 	}
 	
