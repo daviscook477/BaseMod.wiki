@@ -35,9 +35,9 @@ public class LibraryTypeEnum {
 In addition to defining a patch to the `CardColor` enum you will need to register the custom color with BaseMod so it can properly implement the rest of the features related to that color. For example you'll need to specify a path to the energyOrb and to the card backgrounds. To do this you will call the `addColor` method detailed in the `API` section of this wiki page. However it is **very important** that `addColor` is called in your `@SpireInitializer` method. Do not call it in `postInitialize` or any of your other hooks. Generally you want to prefix your color with your mods name so that in case you are using the same color as someone else you won't run into unexpected compatibility problems.
 
 # API
-`addColor(String color, Color bgColor, Color backColor, Color frameColor, Color frameOutlineColor, Color descBoxColor, Color trailVfxColor, Color glowColor, String attackBg, String skillBg, String powerBg, String energyOrb, String attackBgPortrait, String skillBgPortrait, String powerBgPortrait, String energyOrbPortrait)`
+`addColor(AbstractCard.CardColor color, Color bgColor, Color backColor, Color frameColor, Color frameOutlineColor, Color descBoxColor, Color trailVfxColor, Color glowColor, String attackBg, String skillBg, String powerBg, String energyOrb, String attackBgPortrait, String skillBgPortrait, String powerBgPortrait, String energyOrbPortrait, String cardEnergyOrb)`
 
-* `color` - this should be `MY_CUSTOM_COLOR.toString()`
+* `color` - this should be `MY_CUSTOM_COLOR`
 * `bgColor` - background color
 * `backColor` - back color
 * `frameColor` - frame color
@@ -52,3 +52,4 @@ In addition to defining a patch to the `CardColor` enum you will need to registe
 * `skillBgPortrait` - path to your skill background image for the card inspect view (paths start at the root of your jar)
 * `powerBgPortrait` - path to your power background image for the card inspect view (paths start at the root of your jar)
 * `energyOrbPortrait` - path to your energy orb image for the card inspect view (paths start at the root of your jar)
+* `cardEnergyOrb` - path to your small energy orb image for card descriptions
