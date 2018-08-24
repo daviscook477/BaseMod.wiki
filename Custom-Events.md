@@ -32,16 +32,17 @@ Now that you have created your event, you will want to add that event to one of 
 
 All you need to do is call this method in receivePostInitialize: 
 
-`BaseMod.addEvent(String eventID, Class<? extends AbstractEvent> class, BaseMod.EventPool pool)`
+`BaseMod.addEvent(String eventID, Class<? extends AbstractEvent> class, String dungeonID)`
 * `eventID` : The ID of the event. This should be the same as in your eventStrings.json
 * `class` : The class of the event you are adding.
-* `pool` : The event pool you want to stick your event in (THE_EXORDIUM, THE_CITY, THE_BEYOND, ALL)
+* `dungeonID` : The ID of the dungeon whose pool you want to add the event to. (e.g. `Exordium.ID`, `TheCity.ID`, `TheBeyond.ID`). Leaving off this argument adds the event to all pools.
 
 A quick example using the method above would be:
 
 ```java
 @Override
 public void receivePostInitialize() {
-    BaseMod.addEvent(MyFirstEvent.ID, MyFirstEvent.class, BaseMod.EventPool.ALL);
+    BaseMod.addEvent(MyFirstEvent.ID, MyFirstEvent.class);
+    BaseMod.addEvent(MySecondEvent.ID, MySecondEvent.class, TheCity.ID);
 }
 ```
