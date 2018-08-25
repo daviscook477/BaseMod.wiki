@@ -22,7 +22,7 @@ public TestStrike()
 {
     super(ID, NAME, IMG, COST, DESCRIPTION, CardType.ATTACK, CardColor.RED, CardRarity.RARE, CardTarget.ENEMY);
 
-    CardTags.addTags(this, BaseModTags.STRIKE);
+    CardTags.addTags(this, BaseModTags.BASIC_STRIKE, BaseModTags.STRIKE);
     ...
 }
 ```
