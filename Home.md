@@ -8,10 +8,13 @@ BaseMod is a modding API for Slay The Spire that allows for modders to more easi
 
 It supports things like:
 1. Adding custom relics
-2. Adding custom cards (with entirely new card colors)
-3. Adding custom player classes
+1. Adding custom cards (with entirely new card colors)
+1. Adding custom player classes
+1. Adding custom potions
+1. Adding custom events
+1. Adding custom monsters
 
-Future plans are to expand this API to encompass even more parts of the game (like potions, events, fights, etc...)
+Future plans are to expand this API to encompass even more parts of the game .
 
 There are currently hooks to deal with:
 1. Card draw
