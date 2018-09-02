@@ -15,8 +15,8 @@ Now inside the `my_mods` folder let's go ahead and create another folder called 
 
 There are two popular IDEs used in modding Slay The Spire. The more popular of the two is IntelliJ, as it is easier to set up, but you can use Eclipse if you desire.
 
-IntelliJ Setup Tutorial: [Link](https://github.com/daviscook477/BaseMod/wiki/IntelliJ-Environment-Setup)
-Eclipse Setup Tutorial: [Link](https://github.com/daviscook477/BaseMod/wiki/Eclipse-Environment-Setup)
+* IntelliJ Setup Tutorial: [Link](https://github.com/daviscook477/BaseMod/wiki/IntelliJ-Environment-Setup)
+* Eclipse Setup Tutorial: [Link](https://github.com/daviscook477/BaseMod/wiki/Eclipse-Environment-Setup)
 
 ## Actually Modding!
 Congratulations! If you've made it this far you've finished setting up your development environment and should be ready to actually start developing your mod. Before continuing we're going to go over some of the fundamentals of how ModTheSpire and BaseMod work so you can use them to make your mod. ModTheSpire is the modloader for Slay The Spire and allows you to directly make changes to the game's code. This process is a bit tedious and subject to changes **every** time Slay The Spire is patched but may be necessary for some particularly complex features that mods try to add. BaseMod provides a more convenient **API** so mods for the most part can avoid directly changing the game's code. As such you are likely to use BaseMod and ModTheSpire in combination for modding projects. BaseMod's **API** is focused around the idea of firing events and having mods subscribe to/listen for those events. For example if you want to make a mod that heals the player 5 HP every time a card is exhausted you would use BaseMod to subscribe to the `PostExhaust` event and then you could would be able to listen for that event using an event handler. In this example we will be creating a simple mod that shows how to use BaseMod's subscription system. In the future there may be tutorials showing how to use the Custom Character system and GUI but for now if you wish to use those systems take a look at the documentation here on the wiki and other mods that already use them.
