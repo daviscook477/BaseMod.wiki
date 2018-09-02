@@ -32,6 +32,10 @@ It'll open up to your newly generated `pom.xml` file. Go ahead and copy paste th
 
 Example pom.xml: [Link](https://gist.github.com/alexdriedger/fb74397086ee80073417f19d6305bb05)
 
+# Dependencies
+
+Copy `ModTheSpire.jar` and `BaseMod.jar` into the `lib` folder you created earlier. Then, go to your Slay The Spire folder and copy `desktop-1.0.jar` into the lib folder too.
+
 Now press Ctrl+Alt+Shift+S to open up Project Structure and click on Modules on the left. Go ahead and check off all your dependencies and hit `Apply`.
 
 ![](https://i.imgur.com/zcsFzzJ.png)
