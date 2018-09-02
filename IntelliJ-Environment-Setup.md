@@ -52,6 +52,8 @@ Expand `Lifecycle` and double click `package`
 
 ![](https://cdn.discordapp.com/attachments/398373038732738570/485632315901345802/idea64_2018-09-01_19-08-21.png)
 
+It will then output a `.jar` you can use as a mod to the directory specified by your `pom.xml`.
+
 ```xml
 <target>
     <copy file="target/ExampleMod.jar" tofile="../lib/ExampleMod.jar"/> // tofile location is where you can find your compiled .jar file
