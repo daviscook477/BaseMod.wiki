@@ -40,6 +40,8 @@ Take a look around the wiki to learn the specifics of exactly what BaseMod has t
 * https://github.com/daviscook477/BaseMod/wiki/Custom-Characters
 * https://github.com/daviscook477/BaseMod/wiki/Custom-Events
 * https://github.com/daviscook477/BaseMod/wiki/Custom-Relics
+* https://github.com/daviscook477/BaseMod/wiki/Custom-Keywords
+* https://github.com/daviscook477/BaseMod/wiki/Custom-Potions
 * https://github.com/daviscook477/BaseMod/wiki/Mod-Badges
 * https://github.com/daviscook477/BaseMod/wiki/Examples
 * https://github.com/daviscook477/BaseMod/wiki/FAQ
