@@ -48,11 +48,9 @@ You can build your project by going to `View > Tool Windows > Maven Projects`. I
 
 ![](https://i.imgur.com/7aaKFdc.png)
 
-Go ahead and press the icon with the small `m` in the corner. 
+Expand `Lifecycle` and double click `package`
 
-![](https://i.imgur.com/jHFQG4d.png)
-
-Type in `package` and hit execute! A jar file with your mod will be created in the directory specified by the `pom.xml`.
+![](https://cdn.discordapp.com/attachments/398373038732738570/485632315901345802/idea64_2018-09-01_19-08-21.png)
 
 ```xml
 <target>
