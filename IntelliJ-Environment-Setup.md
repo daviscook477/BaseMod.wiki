@@ -59,4 +59,9 @@ It will then output a `.jar` you can use as a mod to the directory specified by 
     <copy file="target/ExampleMod.jar" tofile="../lib/ExampleMod.jar"/> // tofile location is where you can find your compiled .jar file
 </target>
 ```
+## Actually Modding!
+
+You can start making your mod at the next part of the tutorial here:
+
+Starting Your Mod: [Link](https://github.com/daviscook477/BaseMod/wiki/Starting-Your-Mod)
 
