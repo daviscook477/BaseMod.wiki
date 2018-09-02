@@ -42,6 +42,8 @@ Now press Ctrl+Alt+Shift+S to open up Project Structure and click on Modules on 
 
 All your code will go into `your_mod\src\main\java`. Simply create a new file by right clicking on the directory and going to `New > Class`. You can create directories by doing `New > Directory`.
 
+# Building
+
 You can build your project by going to `View > Tool Windows > Maven Projects`. It will open up this side window:
 
 ![](https://i.imgur.com/7aaKFdc.png)
