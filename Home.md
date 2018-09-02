@@ -22,10 +22,11 @@ Take a look around the wiki to learn the specifics of exactly what BaseMod has t
 
 ## Console and IDs that it uses
 * https://github.com/daviscook477/BaseMod/wiki/Console
-* https://github.com/daviscook477/BaseMod/wiki/Card-IDs
-* https://github.com/daviscook477/BaseMod/wiki/Encounter-IDs
-* https://github.com/daviscook477/BaseMod/wiki/Event-IDs
-* https://github.com/daviscook477/BaseMod/wiki/Potion-IDs
+* https://github.com/daviscook477/BaseMod/wiki/IDs:-Cards
+* https://github.com/daviscook477/BaseMod/wiki/IDs:-Encounters
+* https://github.com/daviscook477/BaseMod/wiki/IDs:-Events
+* https://github.com/daviscook477/BaseMod/wiki/IDs:-Potions
+* https://github.com/daviscook477/BaseMod/wiki/IDs:-Relics
 
 ## Installation and Requirements
 * https://github.com/daviscook477/BaseMod/wiki/Installation
