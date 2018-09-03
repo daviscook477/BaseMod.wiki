@@ -143,9 +143,9 @@ public class MyMod implements EditCharactersSubscriber {
 		
 		logger.info("add " + MyPlayerClassEnum.MY_PLAYER_CLASS.toString());
 		BaseMod.addCharacter(MyCharcter.class, "My Character", "character class string",
-				AbstractCardEnum.MY_CUSTOM_COLOR.toString(), "My Character",
+				AbstractCardEnum.MY_CUSTOM_COLOR, "My Character",
 				MY_CHARACTER_BUTTON , MY_CHARACTER_PORTRAIT,
-				MyPlayerClassEnum.MY_PLAYER_CLASS.toString());
+				MyPlayerClassEnum.MY_PLAYER_CLASS);
 		
 		logger.info("done editting characters");
 	}
