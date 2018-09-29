@@ -69,7 +69,7 @@ public class MyCharacter extends AbstractPlayer {
         public static final String MY_CHARACTER_SKELETON_ATLAS = "img/char/skeleton.atlas"; // spine animation atlas
         public static final String MY_CHARACTER_SKELETON_JSON = "img/char/skeleton.json"; // spine animation json
 
-	public MyCharacter (String name, PlayerClass chonseClass) {
+	public MyCharacter (String name, PlayerClass chosenClass) {
 		super(name, setClass);
 		
 		this.dialogX = (this.drawX + 0.0F * Settings.scale); // set location for text bubbles
