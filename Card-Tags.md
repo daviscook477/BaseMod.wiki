@@ -19,8 +19,6 @@ BaseMod comes with some tags by default:
   * Your basic Strike should be tagged with both `BASIC_STRIKE` and `STRIKE` if it is to work with Perfected Strike.
 * `BaseModCardTags.BASIC_DEFEND`
   * A card tagged with this counts as a basic Defend card for events such as Back to Basics.
-* `BaseModCardTags.GREMLIN_MATCH`
-  * A card tagged with this is added to the Gremlin Match Game event. A custom character **must** tag at least one card with this or the Gremlin Match Game event will crash.
 * `BaseModCardTags.FORM`
   * A card tagged with this counts like Demon Form, Wraith Form, and Echo Form for the My True Form custom modifier.
 
