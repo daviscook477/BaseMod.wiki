@@ -138,15 +138,16 @@ public class MyMod implements EditCharactersSubscriber {
 
         @Override
 	public void receiveEditCharacters() {
-		logger.info("begin editting characters");
+		logger.info("begin editing characters");
 		
 		logger.info("add " + MyPlayerClassEnum.MY_PLAYER_CLASS.toString());
-		BaseMod.addCharacter(MyCharcter.class, "My Character", "character class string",
-				AbstractCardEnum.MY_CUSTOM_COLOR, "My Character",
-				MY_CHARACTER_BUTTON , MY_CHARACTER_PORTRAIT,
+		BaseMod.addCharacter(new MyCharcter(CardCrawlGame.playerName),
+				AbstractCardEnum.MY_CUSTOM_COLOR,
+				MY_CHARACTER_BUTTON,
+				MY_CHARACTER_PORTRAIT,
 				MyPlayerClassEnum.MY_PLAYER_CLASS);
 		
-		logger.info("done editting characters");
+		logger.info("done editing characters");
 	}
 
 }
