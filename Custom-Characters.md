@@ -1,3 +1,5 @@
+**SEE:** https://github.com/daviscook477/BaseMod/wiki/Migrating-to-4.0
+
 # Constructor
 `AbstractPlayer(String name, AbstractPlayer.PlayerClass chosenClass)`
 * `name` - the character id
