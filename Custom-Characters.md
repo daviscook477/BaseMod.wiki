@@ -34,14 +34,11 @@ public class MyPlayerClassEnum {
 Note that `addCharacter` should only be called in the `receiveEditCharacters` callback of `EditCharactersSubscriber`.
 
 `addCharacter(Class characterClass, String titleString, String classString, String color, String selectText, String selectButton, String portrait, String characterID)`
-* `characterClass` - the actual `Class` for your character (instance of `java.lang.Class`) (obtainable by `MyCharacter.class`)
-* `titleString` - the name of your character as it shows up in the statistics, you can/should use coloring for this string. For example the ironclad would be `#rThe #rIronclad`
-* `classString` - honest I don't know what this one is used for so do anything non-null here
-* `color` - the name of the custom color for this character, e.g. `MY_CUSTOM_COLOR.toString()` where `MY_CUSTOM_COLOR` is the enum value for this character's color
-* `selectText` - the name of your character that shows up on the character select screen, e.g. `My Character`
-* `selectButton` - the path to the select button texture (starting at the root of your jar)
-* `portrait` - the path to your character select portrait texture (starting at the root of your jar) (size: 1920px x 1200px)
-* `characterID` - should be `MY_PLAYER_CLASS.toString()` where `MY_PLAYER_CLASS` is the enum value for this character's class
+* `character` - An instance of your character
+* `color` - The name of the custom color for this character, e.g. `MY_CUSTOM_COLOR.toString()` where `MY_CUSTOM_COLOR` is the enum value for this character's color
+* `selectButtonPath` - The path to the select button texture (starting at the root of your jar)
+* `portraitPath` - The path to your character select portrait texture (starting at the root of your jar) (size: 1920px x 1200px)
+* `characterID` - Should be `MY_PLAYER_CLASS` where `MY_PLAYER_CLASS` is the enum value for this character's class
 
 # Example
 
