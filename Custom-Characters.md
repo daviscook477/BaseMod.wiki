@@ -1,12 +1,5 @@
 **SEE:** https://github.com/daviscook477/BaseMod/wiki/Migrating-to-4.0
 
-# Constructor
-`AbstractPlayer(String name, AbstractPlayer.PlayerClass chosenClass)`
-* `name` - the character id
-* `chosenClass` - the chosen class for the player
-
-For an example of what must be done in the constructor take a look in the example section down below.
-
 # Enums
 
 The base game denotes character options using the `AbstractPlayer.PlayerClass` enum so in order to add a new character to the game you must patch the enum using `ModTheSpire`'s enum patching feature in addition to registering it with **BaseMod**. Here is an example of how to do so:
@@ -60,7 +53,7 @@ import com.megacrit.cardcrawl.powers.AbstractPower;
 import com.megacrit.cardcrawl.screens.CharSelectInfo;
 import com.megacrit.cardcrawl.unlock.UnlockTracker;
 
-public class MyCharacter extends AbstractPlayer {
+public class MyCharacter extends CustomPlayer {
 	public static final int ENERGY_PER_TURN = 3; // how much energy you get every turn
 	public static final String MY_CHARACTER_SHOULDER_2 = "img/char/shoulder2.png"; // campfire pose
         public static final String MY_CHARACTER_SHOULDER_1 = "img/char/shoulder1.png"; // another campfire pose
@@ -68,8 +61,8 @@ public class MyCharacter extends AbstractPlayer {
         public static final String MY_CHARACTER_SKELETON_ATLAS = "img/char/skeleton.atlas"; // spine animation atlas
         public static final String MY_CHARACTER_SKELETON_JSON = "img/char/skeleton.json"; // spine animation json
 
-	public MyCharacter (String name, PlayerClass chosenClass) {
-		super(name, setClass);
+	public MyCharacter (String name) {
+		super(name, MyPlayerClassEnum.MY_PLAYER_CLASS);
 		
 		this.dialogX = (this.drawX + 0.0F * Settings.scale); // set location for text bubbles
 		this.dialogY = (this.drawY + 220.0F * Settings.scale); // you can just copy these values
@@ -114,7 +107,7 @@ public class MyCharacter extends AbstractPlayer {
 	public static CharSelectInfo getLoadout() { // the rest of the character loadout so includes your character select screen info plus hp and starting gold
 		return new CharSelectInfo("My Character", "My character is a person from the outer worlds. He makes magic stuff happen.",
 				STARTING_HP, MAX_HP, ORB_SLOTS, STARTING_GOLD, HAND_SIZE,
-			MyPlayerClassEnum.MY_PLAYER_CLASS, getStartingRelics(), getStartingDeck(), false);
+			this, getStartingRelics(), getStartingDeck(), false);
 	}
 	
 }
