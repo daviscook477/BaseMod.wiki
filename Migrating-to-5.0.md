@@ -6,9 +6,9 @@ Should return class name as it appears next to your player name in game
 
 ```Java
 @Override
-public Color getCardColor() {}
+public AbstractCard.CardColor getCardColor() {}
 ```
-Should return any color object
+Should return the card color enum to be associated with your character.
 
 ```Java
 @Override
@@ -61,6 +61,36 @@ Should return class name as it appears in run history screen.
 public AbstractPlayer newInstance() {}
 ```
 Should return a new instance of your character, sending this.name as its name parameter.
+
+```Java
+@Override
+public String getSpireHeartText() {}
+```
+Should return a string containing what text is shown when your character is about to attack the heart. For example, the defect is "NL You charge your core to its maximum..."
+
+```Java
+@Override
+public Color getSlashAttackColor() {}
+```
+Should return a Color object to be used as screen tint effect when your character attacks the heart.
+
+```Java
+@Override
+public String getVampireText() {}
+```
+The vampire events refer to the base game characters as "brother", "sister", and "broken one" respectively. This method should return a String containing the _**full**_ text that will be displayed as the first screen of the vampires event. Ironclad, for example, returns this: "Navigating an unlit street, you come across several hooded figures in the midst of some dark ritual. As you approach, they turn to you in eerie unison. The tallest among them bares fanged teeth and extends a long, pale hand towards you. NL ~\"Join~ ~us~ ~brother,~ ~and~ ~feel~ ~the~ ~warmth~ ~of~ ~the~ ~Spire.\"~"
+
+```Java
+@Override
+public Color getCardRenderColor() {}
+```
+Should return a Color object to be used to color the miniature card images in run history.
+
+```Java
+@Override
+public AbstractGameAction.AttackEffect[] getSpireHeartSlashEffect() {}
+```
+Should return an AttackEffect array of any size greater than 0. These effects will be played in sequence as your character's finishing combo on the heart. Attack effects are the same as used in damage action and the like.
 
 ```Java
 @Override
