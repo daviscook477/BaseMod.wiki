@@ -78,7 +78,8 @@ Should return a Color object to be used as screen tint effect when your characte
 @Override
 public String getVampireText() {}
 ```
-The vampire events refer to the base game characters as "brother", "sister", and "broken one" respectively. This method should return a String containing the _**full**_ text that will be displayed as the first screen of the vampires event. Ironclad, for example, returns this: "Navigating an unlit street, you come across several hooded figures in the midst of some dark ritual. As you approach, they turn to you in eerie unison. The tallest among them bares fanged teeth and extends a long, pale hand towards you. NL ~\"Join~ ~us~ ~brother,~ ~and~ ~feel~ ~the~ ~warmth~ ~of~ ~the~ ~Spire.\"~"
+The vampire events refer to the base game characters as "brother", "sister", and "broken one" respectively. This method should return a String containing the _**full**_ text that will be displayed as the first screen of the vampires event. Ironclad, for example, returns this: 
+```"Navigating an unlit street, you come across several hooded figures in the midst of some dark ritual. As you approach, they turn to you in eerie unison. The tallest among them bares fanged teeth and extends a long, pale hand towards you. NL ~\"Join~ ~us~ ~brother,~ ~and~ ~feel~ ~the~ ~warmth~ ~of~ ~the~ ~Spire.\"~"```
 
 ```Java
 @Override
