@@ -135,7 +135,6 @@ public class MyMod implements EditCharactersSubscriber {
 		
 		logger.info("add " + MyPlayerClassEnum.MY_PLAYER_CLASS.toString());
 		BaseMod.addCharacter(new MyCharcter(CardCrawlGame.playerName),
-				AbstractCardEnum.MY_CUSTOM_COLOR,
 				MY_CHARACTER_BUTTON,
 				MY_CHARACTER_PORTRAIT,
 				MyPlayerClassEnum.MY_PLAYER_CLASS);
