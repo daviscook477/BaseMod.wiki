@@ -1,6 +1,6 @@
 # Spriter Animations (by https://github.com/kiooeht)
 
-Get **Spriter** from https://brashmonkey.com/ and use it to create your animation. This will require having your character model split up into separate textures so you can move them about individually and some knowledge of skeletal animation. Try taking a look on youtube for "spriter tutorial". This is the official tutorial playlist from BrashMonkey https://www.youtube.com/playlist?list=PL8Vej0NhCcI5sxOT64-Z31LW59VUyAVfr. Once you've made your spriter file export it and copy it to the resources directory for your mod. Then when defining your class that **extends** `CustomPlayer` when you make your call to `super` you will want to use this constructor:
+Get **Spriter** from https://brashmonkey.com/ and use it to create your animation. This will require having your character model split up into separate textures so you can move them about individually and some knowledge of skeletal animation. Try taking a look on youtube for "spriter tutorial". This is the official tutorial playlist from BrashMonkey https://www.youtube.com/playlist?list=PL8Vej0NhCcI5sxOT64-Z31LW59VUyAVfr. Once you've made your spriter file, copy it to the resources directory for your mod. Then when defining your class that **extends** `CustomPlayer` when you make your call to `super` you will want to use this constructor:
 
 ```Java
 	public CustomPlayer(String name, PlayerClass playerClass, String[] orbTextures, String orbVfxPath, float[] layerSpeeds, AbstractAnimation animation)
