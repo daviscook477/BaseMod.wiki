@@ -30,7 +30,7 @@ This issue is pretty common if you look at older mods and follow their code stru
 
 ## SpirePatch
 
-### You SHOULD NOT use Replace patch
+### You SHOULD NOT use Replace patch unless absolutely necessary
 
 A Replace patch will completely replace the target method with something else. If you use it, any other mods trying to patch the same method will not work.
 
