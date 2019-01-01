@@ -29,7 +29,7 @@ public class MyVariable extends DynamicVariable
     @Override
     public int baseValue(AbstractCard card)
     {
-        return myInt
+        return myInt;
         // Should generally just be the above.
     }
 
