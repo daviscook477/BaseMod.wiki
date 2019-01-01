@@ -2,7 +2,7 @@
 In the base game, cards use values such as !D! or !M! to display numbers on cards. If you find yourself wanting to put a number onto your card, but none of the base game dynamic variables (!D!, !M!, !B!) work for you or are already in use, then you can create your own dynamic variable.
 
 # Example
-```
+```Java
 public class MyVariable extends DynamicVariable
 {
     @Override
