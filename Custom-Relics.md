@@ -11,6 +11,8 @@ The `CustomRelic` class can be extended to make relics easier. It handles loadin
 
 The size of the relic texture should be `128x128px` with the relic image itself only occupying the center ~48 to 64px box. The rest of the texture should be completely transparent.
 
+A template supplied by the devs can be found [here](https://cdn.discordapp.com/attachments/484898639391621143/529958811570798592/unknown.png). Make your relic fit snugly inside the innermost square.
+
 # Example
 Here's an example of how you could add a relic that gives the player max hp when they pick it up
 
