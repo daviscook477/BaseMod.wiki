@@ -56,7 +56,7 @@ This is **NOT A COMPLETE LIST** of hooks. Check `src/main/java/basemod/interface
 ## Starting Deck / Relics
 * `boolean receivePostCreateStartingDeck(cardsToAdd)` - Immediately after the character's starting deck is created. Returning true will remove all the cards from the default starting deck. Add the cards you want to be in the starting deck to `cardsToAdd`.
 * `boolean receievePostCreateStartingRelics(relicsToAdd)` - Immediately after the character's starting relics are created. Returning true will remove all the default relics from the player. Add the relics you want to be in the starting deck to `relicsToAdd`.
-* `void receiveRelicGet(AbstractRelic r)` - Immediately
+* `void receiveRelicGet(AbstractRelic r)`
 
 ## Shop
 * `void receivePostCreateShopRelics(relics, sceenInstance)` - Immediately after the shop generates its relics. Modifying `relics` will change the relics in the shop. `screenInstance` is an instance of the `ShopScreen`.
