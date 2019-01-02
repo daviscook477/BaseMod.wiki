@@ -2,6 +2,8 @@
 
 BaseMod uses a subscription model to handle hooks. If you want to receive a specific hook you `subscribeTo` it and if you want to stop receiving the event you `unsubscribeFrom` it.
 
+You should generally only use BaseMod subscribers in your main mod file (the one with @SpireInitialize), and then call the desired in whatever class you're trying to from the subscriber in your main mod file. This is to prevent multiple instances of the same thing from subscribing repeatedly and never subscribing.
+
 ## New Subscription Example
 * `BaseMod.subscribe(this)` where `this` is an instance of some subscriber, this method will subscribe `this` to **all** hooks it implements subscribers for.
 * `BaseMod.unsubscribe(this)` where `this` is an instance of some subscriber, this method will unsubscribe `this` from **all** hooks it implements subscribers for.
