@@ -28,6 +28,9 @@ This is **NOT A COMPLETE LIST** of hooks. Check `src/main/java/basemod/interface
 * `void receivePostEnergyRecharge()` - At the start of every player turn, after energy has recharged.
 
 ## Rendering
+* `void receiveCameraRender(OrthographicCamera camera)`
+* `void receiveModelRender(ModelBatch batch, Environment env)` - Used in conjunction with `receiveCameraRender`.
+* `void receivePreRoomRender(SpriteBatch sb)` - Under the player and monsters, over the background.
 * `void receiveRender(SpriteBatch)` - Under tips and the cursor, above everything else.
 * `void receivePostRender(SpriteBatch)` - Above everything.
 
@@ -40,10 +43,20 @@ This is **NOT A COMPLETE LIST** of hooks. Check `src/main/java/basemod/interface
 * `void receiveStartGame()` - When starting a new game or continuing, after generating/loading the player and before dungeon generation.
 * `void receivePreUpdate()` - Immediately after input is read.
 * `void receivePostUpdate()` - Immediately before input is disposed.
+* `void receivePreDungeonUpdate()` - Called before anything happens in `AbstractDungeon.update()`.
+* `void receivePostDungeonUpdate()` - Called after everything happens in `AbstractDungeon.update()`.
+* `void receivePrePlayerUpdate()` - Called before anything happens in `AbstractPlayer.update()`.
+* `void receivePostPlayerUpdate()` - Called after everything happens in `AbstractPlayer.update()`.
+* `void receivePostBattle(AbstractRoom)` - Called after all of the logic is completed in `AbstractRoom.endBattle()`.
+* `void receiveOnPowersModified()` - Called after `AbstractDungeon.onModifyPower()`.
+* `void receivePostPowerApplySubscriber(AbstractPower p, AbstractCreature target, AbstractCreature source)`
+* `int receiveMapHPChange(int amount)` - Immediately before maxHealth is changed for `AbstractCreature`, allows you to change the amount of hp changed.
+* `void receivePostEnergyRecharge()`
 
 ## Starting Deck / Relics
 * `boolean receivePostCreateStartingDeck(cardsToAdd)` - Immediately after the character's starting deck is created. Returning true will remove all the cards from the default starting deck. Add the cards you want to be in the starting deck to `cardsToAdd`.
 * `boolean receievePostCreateStartingRelics(relicsToAdd)` - Immediately after the character's starting relics are created. Returning true will remove all the default relics from the player. Add the relics you want to be in the starting deck to `relicsToAdd`.
+* `void receiveRelicGet(AbstractRelic r)` - Immediately
 
 ## Shop
 * `void receivePostCreateShopRelics(relics, sceenInstance)` - Immediately after the shop generates its relics. Modifying `relics` will change the relics in the shop. `screenInstance` is an instance of the `ShopScreen`.
