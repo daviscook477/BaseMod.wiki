@@ -6,9 +6,9 @@ To centralize all card, relic, power, events, UI, etc text into one place for ea
 
 `class` - Should be the class file of the kind of strings you are using. A full list of strings can be found below.
 
-`filePath` - A file path to your JSON
+`filePath` - A file path to your JSON.
 
-You can then get an object containing your strings by calling `CardCrawlGame.languagePack.getYourStringType(myKey)`
+You can then get an object containing your strings by calling `CardCrawlGame.languagePack.getYourStringType(myKey)`.
 
 # List of String Types
 
@@ -43,5 +43,5 @@ AchievementStrings
 
 ```java
 private static CardStrings cardStrings = CardCrawlGame.languagePack.getCardStrings(myCardID);
-// Gets the name and descriptions of a card by its ID from your CardStrings
+// Gets the name and descriptions of a card by its ID from your CardStrings.
 ```
