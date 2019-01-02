@@ -52,7 +52,7 @@ import basemod.abstracts.CustomCard;
 
 public class Flare
 extends CustomCard {
-    public static final String ID = "Flare";
+    public static final String ID = "myModID:Flare";
     private static CardStrings cardStrings = CardCrawlGame.languagePack.getCardStrings(ID);
     // Get object containing the strings that are displayed in the game.
     public static final String NAME = cardStrings.NAME;
