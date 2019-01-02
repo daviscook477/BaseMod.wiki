@@ -53,8 +53,10 @@ import basemod.abstracts.CustomCard;
 public class Flare
 extends CustomCard {
     public static final String ID = "Flare";
-    public static final String NAME = "Flare";
-    public static final String DESCRIPTION = "Deal !D! damage. Apply !M! Vulnerable.";
+    private static CardStrings cardStrings = CardCrawlGame.languagePack.getCardStrings(ID);
+    // Get object containing the strings that are displayed in the game.
+    public static final String NAME = cardStrings.NAME;
+    public static final String DESCRIPTION = cardStrings.DESCRIPTION;
     public static final String IMG_PATH = "img/my_card_img.png";
     private static final int COST = 0;
     private static final int ATTACK_DMG = 3;
