@@ -2,6 +2,8 @@
 In the base game there are a few types of rewards you can receive they are, "Card", "Gold/Stolen Gold", "Relic", "Potion", "Emerald/Sapphire Key." Custom rewards aims to allow you to give the player something other than the listed rewards. The example will be a reward that lets you give the player hp.
 
 # API
+
+## Register a CustomReward
 `BaseMod.registerCustomReward(RewardType type, LoadCustomReward onLoad, SaveCustomReward onSave)` - call this in `receivePostInitialize` to make sure that your reward type is loaded properly.
 
 * `type` - This should be an enum of type `RewardType`, this should be unique to your reward and using a base game type may result in unintended side effects.
