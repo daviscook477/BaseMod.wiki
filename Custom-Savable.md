@@ -35,7 +35,7 @@ public class MyCustomBottleRelic extends CustomRelic implements CustomBottleReli
                 setDescriptionAfterLoading();
             }
         }
-        // Uses the card's index saved before to search for the deck and put it in a custom SpireField
+        // Uses the card's index saved before to search for the card in the deck and put it in a custom SpireField.
     }
 }
 ```
