@@ -23,13 +23,8 @@ There are currently hooks to deal with:
 
 Take a look around the wiki to learn the specifics of exactly what BaseMod has to offer.
 
-## Console and IDs that it uses
+## Console
 * https://github.com/daviscook477/BaseMod/wiki/Console
-* https://github.com/daviscook477/BaseMod/wiki/IDs:-Cards
-* https://github.com/daviscook477/BaseMod/wiki/IDs:-Encounters
-* https://github.com/daviscook477/BaseMod/wiki/IDs:-Events
-* https://github.com/daviscook477/BaseMod/wiki/IDs:-Potions
-* https://github.com/daviscook477/BaseMod/wiki/IDs:-Relics
 
 ## Installation and Requirements
 * https://github.com/daviscook477/BaseMod/wiki/Installation
