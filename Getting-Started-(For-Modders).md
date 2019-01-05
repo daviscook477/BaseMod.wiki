@@ -4,7 +4,7 @@ Note that this guide is for **Windows** users. If you're using OS X or Linux mos
 **Slay The Spire** is written in **Java**. So you'll need some prior experience using the **Java Programming Language** or be willing to learn.
 
 ## Modding tools
-In order to do modding for **Slay The Spire** you're absolutely going to need **ModTheSpire** [link](https://github.com/kiooeht/ModTheSpire/releases). It's also recommended that you download **BaseMod** to have access to an easier modding API [link](https://github.com/daviscook477/BaseMod/releases).
+In order to do modding for **Slay The Spire** you're absolutely going to need **ModTheSpire** [link](https://github.com/kiooeht/ModTheSpire/releases). It's also recommended that you download **BaseMod** to have access to an easier modding API [link](https://github.com/daviscook477/BaseMod/releases). You can download them off Steam Workshop. You can also download them off Github, but they will be outdated, so please subscribe to them on Steam Workshop!
 
 ## Folder setup
 For this tutorial we are going to be using a folder called `my_mods` in your `Documents` folder. This folder (the `my_mods` folder will be where you can place all your mods). For this example mod we will create an `example_mod` folder inside `my_mods` to contain all the code for this mod. ![Directory Structure](https://raw.githubusercontent.com/daviscook477/BaseMod/master/github_resources/wiki/folder_setup.png)
