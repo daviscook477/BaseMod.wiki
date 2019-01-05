@@ -128,3 +128,6 @@ public class ExampleMod implements PostExhaustSubscriber,
 	
 }
 ```
+# Adding your Mod Info
+
+Once you're ready to run your mod, be sure to add mod info so MTS can see it. The file goes into the root of your `resource` folder and you can see how to format the file [here](https://github.com/kiooeht/ModTheSpire/wiki/ModInfo).
