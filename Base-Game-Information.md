@@ -1,6 +1,6 @@
 # What is this page?
 
-This page is intended to be the place where we can describe how systems in the base game work so people new to modding can get better acquainted with the game's code base. This page is also a WIP so please feel free to add to it any new knowledge.
+This page is intended to be the place where we can describe how systems in the base game work so people new to modding can get better acquainted with the game's code base. This page is also a WIP so please feel free to add any new knowledge to it.
 
 # Cards and Actions
 
