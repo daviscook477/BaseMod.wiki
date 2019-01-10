@@ -21,7 +21,7 @@ From here we're going to go to `Java Build Path` -> `Libraries`. ![Build Path](h
 Now use `Add External JARs...` to add `ModTheSpire.jar`, `BaseMod.jar`, and `desktop-1.0.jar`. Click okay once you've added all of them. It should look like this: ![All Jars](https://raw.githubusercontent.com/daviscook477/BaseMod/master/github_resources/wiki/all_jars.png).
 
 ## Maven
-Slay The Spire mods for the most part use Maven for building. If you have not installed Maven, go ahead and do that first. Maven requires your mod's folder structure to be set up in a specific way. Specifically all of your source code will need to be in the `src/main/java` folder. To make this happen go back to the settings for your mod. ![Properties Again](https://raw.githubusercontent.com/daviscook477/BaseMod/master/github_resources/wiki/mod_properties.png).
+Slay The Spire mods for the most part use [Maven](https://maven.apache.org/) for building. If you have not installed Maven, go ahead and do that first. Maven requires your mod's folder structure to be set up in a specific way. Specifically all of your source code will need to be in the `src/main/java` folder. To make this happen go back to the settings for your mod. ![Properties Again](https://raw.githubusercontent.com/daviscook477/BaseMod/master/github_resources/wiki/mod_properties.png).
 
 From here we're going to go to `Java Build Path` -> `Source` and then highlight the `example_mod/src` folder and click `Remove` to remove it. Then use `Add Folder` to add `src/main/java` as a source folder. Click okay once you've done this. It should like like: ![New Source Folder](https://raw.githubusercontent.com/daviscook477/BaseMod/master/github_resources/wiki/new_source_folder.png)
 
