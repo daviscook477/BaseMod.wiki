@@ -1,4 +1,4 @@
-# Welcome to the BaseMod wiki
+# Welcome to the BaseMod wiki！
 
 This wiki is designed as a place for players using mods to look up install steps/guides and for modders to read up on the BaseMod modding API and look at some code examples of how to add content to the game.
 
