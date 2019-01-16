@@ -27,7 +27,7 @@ The following methods can be called in the constructor, however, if you want to 
 * `largeTexturePath` - the path to the inspect view texture (1024 x 1024p).
 
 # Registering
-In order to use the methods below to add or remove cards you must implement `EditCardsSubscriber` and then override the `receiveEditCards` method. Inside that method is when you should add or remove cards.
+In order to use the methods below to add or remove cards you must implement `EditCardsSubscriber` in your main mod file and then override the `receiveEditCards` method. Inside that method is when you should add or remove cards.
 
 * `BaseMod.addCard(AbstractCard card)` (note: `CustomCard` extends `AbstractCard`).
 * `BaseMod.removeCard(AbstractCard card)` removes a card from the game (note: removing a card used by an event is currently untested/undefined behavior)
