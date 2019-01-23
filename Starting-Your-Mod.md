@@ -35,7 +35,7 @@ For this example we're going to be counting the number of times a card is exhaus
 
 We will be using those hooks as follows. In `PostDungeonInitialize` we will set the number of cards exhausted this act to 0. In `PostBattle` we will print the total number of cards exhausted and the number of cards exhausted this battle. In `PostExhaust` we will count the number of cards exhausted.
 
-To setup our mod to subscribe to these events we need our `ExampleMod` class to implement the corresponding interfaces: `PostExhaustSubscriber`, `PostBattleSubscriber`, `PostDungeonInitializeSubscriber`. Then we tell BaseMod that we want to listen for those events by using `BaseMod.subscribe(this)`.
+To setup our mod to subscribe to these events we need our `ExampleMod` class to implement the corresponding interfaces: `PostExhaustSubscriber`, `PostBattleSubscriber`, `PostDungeonInitializeSubscriber`. (You can find the full list of such interfaces on the [Hooks page](https://github.com/daviscook477/BaseMod/wiki/Hooks).) Then we tell BaseMod that we want to listen for those events by using `BaseMod.subscribe(this)`.
 
 ```Java
 package example_mod;
