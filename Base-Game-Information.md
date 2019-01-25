@@ -10,4 +10,4 @@ The main method that cards override is the `use()` method which is where cards a
 
 # Action Queue
 
-The way the game actually executes actions is through an action queue, specifically `AbstractDungeon.actionManager`. The `actionManager` is a `public static` object that allows you to queue up actions to be executed. Any time you want something to happen in game as the result of a card being played or as some hook being triggered, you should either add something to the front of the `actionManager`'s queue or to the end of it. To add to the front of the queue use `addToBottom()` and to add to the end of the queue use `addToTop()`.
+The way the game actually executes actions is through an action queue, specifically `AbstractDungeon.actionManager`. The `actionManager` is a `public static` object that allows you to queue up actions to be executed. Any time you want something to happen in game as the result of a card being played or as some hook being triggered, you should either add something to the front of the `actionManager`'s queue or to the end of it. To add to the front of the queue use `addToTop()`, and to add to the end of the queue use `addToBottom()`.
