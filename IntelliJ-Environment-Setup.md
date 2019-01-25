@@ -32,6 +32,8 @@ It'll open up to your newly generated `pom.xml` file. Go ahead and copy paste th
 
 Example pom.xml: [Link](https://gist.github.com/alexdriedger/fb74397086ee80073417f19d6305bb05)
 
+![](https://cdn.discordapp.com/attachments/398373038732738570/538281373019013130/unknown.png)
+
 # Dependencies
 
 Copy `ModTheSpire.jar` and `BaseMod.jar` into the `lib` folder you created earlier. Then, go to your Slay The Spire folder and copy `desktop-1.0.jar` into the lib folder too.
