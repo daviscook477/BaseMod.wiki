@@ -6,7 +6,7 @@ To add or remove relics you need to put your relic manipulation code inside the 
 * `addRelicToCustomPool(AbstractRelic relic, String color)` - this can be used to add a relic to the relic pool for a custom character. **Do not** attempt to use this to add a relic to the shared pool or the ironclad/silent pool.
 
 # RelicStrings
-You are **REQUIRED** to set up RelicStrings (see: [Custom Strings](https://github.com/daviscook477/BaseMod/wiki/Custom-Strings) otherwise your relic(s) will crash the game during startup.
+You are **REQUIRED** to set up RelicStrings (see: [Custom Strings](https://github.com/daviscook477/BaseMod/wiki/Custom-Strings)) otherwise your relic(s) will crash the game during startup.
 
 # CustomRelic Class
 The `CustomRelic` class can be extended to make relics easier. It handles loading the texture for you (if you extend AbstractRelic you need to setup a workaround to load the texture). The constructor is:
