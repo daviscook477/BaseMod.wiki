@@ -2,7 +2,7 @@
 
 You don't actually add "monsters" you add "encounters". Adding an encounter is a two step process, first you must register the monster, then add the encounter to a dungeon.
 
-This API should be called in `postReceiveInitialize`.
+This API should be called in `receivePostInitialize`.
 
 ## Register a Monster
 
