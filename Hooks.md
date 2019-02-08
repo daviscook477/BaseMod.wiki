@@ -19,7 +19,7 @@ Sometimes you need to unsubscribe from an event after it's triggered once. Maybe
 
 # List of Hooks
 
-This is **NOT A COMPLETE LIST** of hooks. Check `src/main/java/basemod/interfaces` for a complete list.
+This is **NOT A COMPLETE LIST** of hooks. Check `[src/main/java/basemod/interfaces](https://github.com/daviscook477/BaseMod/tree/master/mod/src/main/java/basemod/interfaces)` for a complete list.
 
 ## Cards
 * `PostDrawSubscriber` - After a card is drawn.
