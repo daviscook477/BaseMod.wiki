@@ -72,7 +72,7 @@ public class MyCharacter extends CustomPlayer {
 				MY_CHARACTER_CORPSE, 
 				getLoadout(), 20.0F, -10.0F, 220.0F, 290.0F, new EnergyManager(ENERGY_PER_TURN));
 		
-		loadAnimation(MY_CHARACTER_SKELETON_ATLAS, MY_CHARCTER_SKELETON_JSON, 1.0F); // if you're using modified versions of base game animations or made animations in spine make sure to include this bit and the following lines
+		loadAnimation(MY_CHARACTER_SKELETON_ATLAS, MY_CHARACTER_SKELETON_JSON, 1.0F); // if you're using modified versions of base game animations or made animations in spine make sure to include this bit and the following lines
 		
 		AnimationState.TrackEntry e = this.state.setAnimation(0, "animation", true);
 		e.setTime(e.getEndTime() * MathUtils.random());
