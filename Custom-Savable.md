@@ -39,7 +39,7 @@ public class MyCustomBottleRelic extends CustomRelic implements CustomBottleReli
     }
 }
 ```
-If the Methods aren't called, try adding this method to the relics code:
+If the Methods aren't called, try adding this method to the relics/cards code:
 ```java
 @Override
 public Type savedType()
