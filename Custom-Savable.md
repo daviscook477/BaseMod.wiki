@@ -39,3 +39,10 @@ public class MyCustomBottleRelic extends CustomRelic implements CustomBottleReli
     }
 }
 ```
+If the Methods aren't called, try adding this method to the relics code:
+```java
+public Type savedType()
+    {
+        return new TypeToken</*yourTypeHere*/>(){}.getType();
+    }
+```
