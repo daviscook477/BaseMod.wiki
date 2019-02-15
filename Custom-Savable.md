@@ -43,7 +43,7 @@ If the Methods aren't called, try adding this method to the relics/cards code:
 ```java
 @Override
 public Type savedType()
-    {
-        return new TypeToken</*yourTypeHere*/>(){}.getType();
-    }
+{
+    return new TypeToken</*yourTypeHere*/>(){}.getType();
+}
 ```
