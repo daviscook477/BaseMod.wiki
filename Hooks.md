@@ -74,6 +74,7 @@ This is **NOT A COMPLETE LIST** of hooks. Check [`src/main/java/basemod/interfac
 * `EditRelicsSubscriber` - When you should register any relics to add or remove with `BaseMod.addRelic` and `BaseMod.removeRelic`. Do **NOT** initialize any relics or register any relics to add or remove outside of this handler. Slay the Spire needs some things to be done in certain orders and this handler ensures that happens correctly. Note that removing any relics involved in game events is **undefined behavior** currently.
 * `EditCharactersSubscriber` - When you should register any characters to add or remove with `BaseMod.addCharacter` and `BaseMod.removeCharacter`. Do **NOT** initialize any characters or register any relics to add or remove outside of this handler. Slay the Spire needs some things to be done in certain orders and this handler ensures that happens correctly. Note that removing the default characters **IS NOT** supported at this time.
 * `SetUnlocksSubscriber` - When you should register any custom unlocks. Note that removing any unlocks that exist in the base game won't work (it shouldn't crash but it won't do anything). Do **NOT** set up any custom unlocks outside of this handler. Slay The Spire needs some things to be done in certain orders and this handler ensures that happens correctly.
+* `AddAudioSubscriber` - When you should register any sounds to be added with `BaseMod.addAudio`. These sounds can then be played like any other sound registered in the SoundMaster class.
 
 # Example
 
