@@ -62,9 +62,9 @@ public class SampleMod implements PostCreateStartingRelicsSubscriber, PostInitia
 ```
 
 # Some mods using BaseMod
+* (https://github.com/Gremious/StS-DefaultModBase) - This Mod is highly recommended. Please use this as an excellent jumping off point with examples and good practices! Some of the others below are outdated.
 * (https://github.com/gskleres/FruityMod-StS)
 * (https://github.com/daviscook477/CustomClimb)
-* (https://github.com/GraysonnG/BlackMageMod)
 * (https://github.com/ShikiSeiren/NecroMod)
 * (https://github.com/t-larson/ColoredMap)
 * (https://github.com/twanvl/sts-hybrid-character)
