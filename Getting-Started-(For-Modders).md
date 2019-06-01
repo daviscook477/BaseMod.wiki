@@ -17,12 +17,12 @@ Now inside the `my_mods` folder let's go ahead and create another folder called 
 
 There are two IDEs used in modding Slay The Spire. **Please** use IntelliJ. You can use Eclipse, however it is very inconvenient and if you ask for advice the first thing you will be told to do is switch to IntelliJ.
 
-* IntelliJ Setup Tutorial: [Link](https://github.com/daviscook477/BaseMod/wiki/IntelliJ-Environment-Setup)
-* Eclipse Setup Tutorial: [Link](https://github.com/daviscook477/BaseMod/wiki/Eclipse-Environment-Setup)
+* [IntelliJ Setup Tutorial](https://github.com/daviscook477/BaseMod/wiki/IntelliJ-Environment-Setup)
+* [Eclipse Setup Tutorial](https://github.com/daviscook477/BaseMod/wiki/Eclipse-Environment-Setup)
 
 If you already have your IDE setup, you can skip straight to the modding here:
 
-* Starting Your Mod: [Link](https://github.com/daviscook477/BaseMod/wiki/Starting-Your-Mod)
+* [Starting Your Mod](https://github.com/daviscook477/BaseMod/wiki/Starting-Your-Mod)
 
 ## Decompile Your Game
 Follow [this guide](https://github.com/daviscook477/BaseMod/wiki/Decompiling-Your-Game) to decompile Slay The Spire to (essentially) look at the game's source code.
