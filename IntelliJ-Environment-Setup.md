@@ -1,8 +1,6 @@
 # Setting up IntelliJ for Slay The Spire Modding
 
-IntelliJ will be the environment in which you will do all your modding. Download it here.
-
-* IntelliJ: [Link](https://www.jetbrains.com/idea/download/)
+IntelliJ will be the environment in which you will do all your modding. Download it [here](https://www.jetbrains.com/idea/download/).
 
 ## Starting a new project
 
@@ -63,7 +61,5 @@ It will then output a `.jar` you can use as a mod to the directory specified by 
 ```
 ## Actually Modding!
 
-You can start making your mod at the next part of the tutorial here:
-
-Starting Your Mod: [Link](https://github.com/daviscook477/BaseMod/wiki/Starting-Your-Mod)
+You can start making your mod at the next part of the tutorial [here](https://github.com/daviscook477/BaseMod/wiki/Starting-Your-Mod)
 
