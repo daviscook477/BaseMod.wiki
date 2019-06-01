@@ -4,7 +4,7 @@ Note that this guide is for **Windows** users. If you're using OS X or Linux mos
 **Slay The Spire** is written in **Java**. So you'll need some prior experience using the **Java Programming Language** or be willing to learn.
 
 ## Modding tools
-In order to do modding for **Slay The Spire** you're absolutely going to need **ModTheSpire** [link](https://github.com/kiooeht/ModTheSpire/releases). It's also recommended that you download **BaseMod** to have access to an easier modding API [link](https://github.com/daviscook477/BaseMod/releases). You can download them off Steam Workshop. You can also download them off Github, but they will be outdated, so please subscribe to them on Steam Workshop!
+In order to do modding for **Slay The Spire** you're absolutely going to need [**ModTheSpire**](https://github.com/kiooeht/ModTheSpire/releases). It's also recommended that you download [**BaseMod**](https://github.com/daviscook477/BaseMod/releases) to have access to an easier modding API. You can download mods from the Steam Workshop. You can also download them off Github, but they will be outdated, so please subscribe to them on Steam Workshop!
 
 You will also need Java 8 which can be found [here](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Click on your OS and download it before proceeding. You cannot use any other version of Java!
 
