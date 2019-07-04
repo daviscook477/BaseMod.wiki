@@ -49,8 +49,8 @@ Use the `` ` `` key to open the console. This keybind can be changed in the sett
 * `act [actname]` brings you to the start of the specified act
 
 ## Keys to Act 4
-* `endingkey add [color | all]` adds the corresponding key/s to your current run
-* `endingkey lose [color | all]` removes the corresponding key/s from your current run
+* `key add [color | all]` adds the corresponding key/s to your current run
+* `key lose [color | all]` removes the corresponding key/s from your current run
 
 ## History
 * `history random` gives you the relics and deck of a past successful run with your current character at random
