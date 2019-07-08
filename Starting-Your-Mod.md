@@ -2,7 +2,7 @@ Congratulations! If you've made it this far you've finished setting up your deve
 
 ## Adding your Mod Info
 
-Before you start your mod, be sure to add mod info so MTS can see it. The file goes into the root of your `resources` folder and you can see how to format the file [here](https://github.com/kiooeht/ModTheSpire/wiki/ModInfo).
+Before you start your mod, be sure to add mod info so MTS can see it. The file goes into the root of your `src/main/resources` folder and you can see how to format the file [here](https://github.com/kiooeht/ModTheSpire/wiki/ModInfo).
 
 ## @SpireInitializer
 To make a mod that works with BaseMod you're going to want to start out with some boilerplate code.
