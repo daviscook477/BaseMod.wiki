@@ -8,7 +8,8 @@ To centralize all card, relic, power, events, UI, etc text into one place for ea
 
 `filePath` - A file path to your JSON.
 
-You can then get an object containing your strings by calling `CardCrawlGame.languagePack.getYourStringType(myKey)`.
+You can then get an object containing your strings by calling `CardCrawlGame.languagePack.get(StringType)(myKey)`.
+Replacing (StringType) with the proper type.
 
 # List of String Types
 
