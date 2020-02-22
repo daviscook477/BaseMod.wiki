@@ -3,6 +3,7 @@ AutoAdd allows mods to simplify registering all their cards/relic/etc with BaseM
 @Override
 public void receiveEditCards()
 {
+    // No more of this
     BaseMod.addCard(new MyCard1());
     BaseMod.addCard(new MyCard2());
     BaseMod.addCard(new MyCard3());
