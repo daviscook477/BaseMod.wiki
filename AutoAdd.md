@@ -1,4 +1,14 @@
-
+AutoAdd allows mods to simplify registering all their cards/relic/etc with BaseMod, instead of manually adding each card like this:
+```java
+@Override
+public void receiveEditCards()
+{
+    BaseMod.addCard(new MyCard1());
+    BaseMod.addCard(new MyCard2());
+    BaseMod.addCard(new MyCard3());
+    // etc.
+}
+```
 
 # API
 ### Configuration
