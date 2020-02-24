@@ -15,6 +15,10 @@ public void receiveEditCards()
 ### Configuration
 * `AutoAdd(String modID)`
   * `modID` : The ID of the mod you want to search for classes.
+* `overrideClassPool(ClassPool pool)`
+  * `pool` : The javassist ClassPool AutoAdd should use to find classes.
+  * Defaults to `Loader.getClassPool()`
+  * ***Note:** Normally the only time you should have to alter this is if you want to use AutoAdd inside a [Raw patch](https://github.com/kiooeht/ModTheSpire/wiki/SpirePatch#raw).*
 * `setDefaultSeen(boolean seen)`
   * `seen` : Whether or not cards should default to seen.
   * By default, cards are NOT seen.
