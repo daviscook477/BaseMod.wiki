@@ -29,7 +29,7 @@ public void receiveEditCards()
 * `<T> Collection<CtClass> findClasses(Class<T> type)`
   * Finds all non-abstract, non-interface classes that inherit from the class given by `type`.
   * This *includes* any classes that have the `@AutoAdd.Ignore` annotation.
-* <T> void any(Class<T> type, BiConsumer<Info, T> add)`
+* `<T> void any(Class<T> type, BiConsumer<Info, T> add)`
   * Find classes as per `findClasses`, gets info about their annotations (see below), then calls the given function/lambda `add` with that info and a new instance of the class.
   * This *excludes* any classes that have the `@AutoAdd.Ignore` annotation (see below).
   * A class MUST have a constructor that takes no arguments (or be ignored), otherwise `any` will crash.
