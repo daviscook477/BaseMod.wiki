@@ -1,5 +1,5 @@
 # Custom Savable
-When you need to store a value on a card or relic between runs that isn't a relic's `counter` value or a card's `misc` value, you use a custom savable to save and load it between runs. 
+When you need to store a value on a card or relic, between saves and loads of a run, that isn't a relic's `counter` value or a card's `misc` value, you use a custom savable to do that. 
 
 # API
 
