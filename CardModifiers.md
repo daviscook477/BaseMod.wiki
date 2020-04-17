@@ -45,6 +45,8 @@ When a CardModifier's `modifyDescription()` method is called, it is passed the c
 
 # Alternate Costs
 
+note: Alternate costs have been moved to a standalone interface. To use them, your card modifier (or relic, power, other card, etc) must `implements AlternateCardCostModifier`
+
 Perhaps the most powerful feature is the ability to implement alternate costs. `AbstractCardModifier` has several methods which support the creation of a way to make a card castable using just about any resource you can imagine, ranging from simple health or gold, to more abstract concepts like letters in the card's description. The methods allow complete freedom of what you count as a resource, and what qualifies as "spending" that resource.
 
 ### getAlternateResource
