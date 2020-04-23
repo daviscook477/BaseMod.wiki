@@ -57,11 +57,9 @@ In some cases, you might want your event to have more specific spawning conditio
 The method should be called as
 `BaseMod.addEvent(new AddEventParams.Builder(eventID, eventClass).create());`
 
-A variety of additional methods can be used to for more conditions. These should be appended on the builder before the `create()` call. For example:
+Additional methods to add more conditions should be appended on the builder before the `create()` call. For example:
 
-```java
-new AddEventParams.Builder(MySecondEvent.ID, MySecondEvent.class).dungeonID(TheCity.ID).create()
-```
+`new AddEventParams.Builder(MySecondEvent.ID, MySecondEvent.class).dungeonID(TheCity.ID).create()`
 
 ### Builder methods:
 
