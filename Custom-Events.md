@@ -65,7 +65,7 @@ new AddEventParams.Builder(MySecondEvent.ID, MySecondEvent.class).dungeonID(TheC
 
 ### Builder methods:
 
-* `dungeonID(String dungeonID)` `dungeonIDs(String... dungeonIDs)` : Limits the event to appearing in the specified acts. If not specified, the event can appear in any act.
+* `dungeonID(String dungeonID)` `dungeonIDs(String... dungeonIDs)` : Limits the event to appearing in the specified acts. If not specified, the event can appear in any act. For one time events, this doesn't function as they are all added to the event list at the start of the game. If you wish to limit the acts for a one time event, use the bonusCondition.
 
 * `playerClass(AbstractPlayer.PlayerClass playerClass)` : Limits the event to appearing when playing the specified character.
 
