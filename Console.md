@@ -31,7 +31,7 @@ Use the `` ` `` key to open the console. This keybind can be changed in the sett
 * `info toggle` Settings.isInfo
 * `potion [pos] [id]` gain specified potion in specified slot (0, 1, or 2)
 * `hp add [amount]` heal amount
-* `hp remove [amount]` hp loss
+* `hp lose [amount]` hp loss
 * `maxhp add [amount]` gain max hp
 * `maxhp remove [amount]` lose max hp
 * `debug [true/false]` sets `Settings.isDebug`
