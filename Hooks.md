@@ -58,7 +58,7 @@ To avoid this exception you need to use `BaseMod.unsubscribeLater` which will re
 
 |Name|Parameter|Return|Description|Notes|
 |---|---|---|---|---|
-| |PreStartGame| | |Before starting or continuing a game.|Before generating/loading the player.|
+|PreStartGame| | |Before starting or continuing a game.|Before generating/loading the player.|
 
 #### Pre
 * Before the event.
