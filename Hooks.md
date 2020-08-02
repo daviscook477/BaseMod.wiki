@@ -1,101 +1,129 @@
-# Subscription Model
+# Hooks
 
-BaseMod uses a subscription model to handle hooks. If you want to receive a specific hook you `subscribeTo` it and if you want to stop receiving the event you `unsubscribeFrom` it.
+## Subscription Model
+BaseMod uses a subscription model to handle hooks. If you want to receive a specific hook you `subscribeTo` it.
+If you want to stop receiving the event you `unsubscribeFrom` it.
 
-You should generally only use BaseMod subscribers in your main mod file (the one with @SpireInitialize), and then call the desired method in whatever class you're trying to from the subscriber in your main mod file. This is to prevent multiple instances of the same thing from subscribing repeatedly and never unsubscribing.
-
-## New Subscription Example
-* `BaseMod.subscribe(this)` where `this` is an instance of some subscriber, this method will subscribe `this` to **all** hooks it implements subscribers for.
-* `BaseMod.unsubscribe(this)` where `this` is an instance of some subscriber, this method will unsubscribe `this` from **all** hooks it implements subscribers for.
-* `BaseMod.subscribe(this, Class<? extends ISubscriber> toAddClass)` where `this` is an instance of some subscriber, this method will subscribe `this` to **only** the `toAddClass` hook.
-* `BaseMod.unsubscribe(this, Class<? extends ISubscriber> toRemoveClass)` where `this` is an instance of some subscriber, this method will unsubscribe `this` from **only** the `toRemoveClass` hook.
-
-## Old Subscription Example (Deprecated API)
+You should generally only use BaseMod subscribers in your main mod file (the one with @SpireInitialize), and then call the desired method(s) from the subscriber method in your main mod file. This is to prevent multiple instances of the same thing from subscribing repeatedly and never unsubscribing.
+ 
+### New Subscription Example
+* `BaseMod.subscribe(this)`
+    * where `this` is the instance of some subscriber
+    * `this` should be the `SpireInitializer` instance
+    * this method will subscribe `this` to __all__ hooks it implements subscriber for
+* `BaseMod.unsubscribe(this)`
+    * this method will unsubscribe `this` from __all__ hooks it implements subscriber for
+* `BaseMod.subscribe(this, Class<? extends ISubscriber> toAddClass>)`
+    * this method will subscribe `this` to __only__ the `toAddClass` hook
+* `BaseMod.unsubscribe(this, Class<? extends ISubscriber> toRemoveClass)`
+    * this method will unsubscribe `this` from __only__ the `toRemoveClass` hook
+    
+### Old Subscription Example (Deprecated API)
 * `BaseMod.subscribeTo...(this)`
 * `BaseMod.unsubscribeFrom...(this)`
 
-## UnsubscribeLater
-Sometimes you need to unsubscribe from an event after it's triggered once. Maybe you only want to listen for the first time a card is played or the first time a dungeon is set up. In that case you're going to want to `unsubscribe` from a hook **in** the callback method for the hook. However if you were to directly call `BaseMod.unsubscribe` in your `receiveSomeReallyCoolEvent` method you will throw a `ConcurrentModificationException` which is what happens in Java when you try and modify a list at the same time it is being iterated over. To avoid this exception you need to use `BaseMod.unsubscribeLater` which will register your subscriber to be unsubscribed **after** the bit of code that could throw the exception.
+### UnsubscribeLater
+Sometimtes you need to unsubscribe from an event after it's triggered once. Maybe you want listen only for the first time the event is triggered.
 
-# List of Hooks
+In that case you're going to want to `unsubscribe` from a hook __in__ the callback method for the hook. 
+However if you were to directly call `BaseMod.unsubscribe` in your `recieve...` method 
+you will throw a `ConcurrentModificationException` which is what happens in Java when you try and modify a list at the same time it is being iterated over.
 
-This is **NOT A COMPLETE LIST** of hooks. Check [`src/main/java/basemod/interfaces`](https://github.com/daviscook477/BaseMod/tree/master/mod/src/main/java/basemod/interfaces) for a complete list.
+To avoid this exception you need to use `BaseMod.unsubscribeLater` which will register your subscriber to be unsubscribed __after__ the bit of code that could throw the exception.
 
-## Cards
-* `PostDrawSubscriber` - After a card is drawn.
-* `PostExhaustSubscriber` - After a card is exhausted.
-* `OnCardUseSubscriber` - Directly after a card is used (can be used to add additional functionality to cards on use).
+## Overview
+> You can get the Interface with Name+`Subscriber` and the method with `reiceive`+Name.
+> Exceptions are written out.
 
-## Energy
-* `PostEnergyRechargeSubscriber` - At the start of every player turn, after energy has recharged.
+|Type|Name|Parameter|Return|Description|Notes|
+|---|---|---|---|---|---|
+| |ISubcriber| | |The base interface.|All hooks implement this interface.|
+| | | | | | |
+|___Adder___| | | |Here you can add custom content.|This content shouldn't be added somewhere else.|
+| |AddAudio| | |Register audio here.|With `BaseMod.addAudio`.<br/>Can be used later with `SFXAction`.|
+| |AddCustomModeMods|List<CustomMod> customMods| |Register CustomMods here.|With `customMods.add`.<br/>Check activated mods with `AbstractPlayer.customMods.contains`|
+| |EditCards| | |Register cards here.|With `BaseMod.addCard`.|
+| |EditCharacters| | |Register characters here.|With `BaseMod.addCharacter`.|
+| |EditKeywords| | |Register keywords here.|With `BaseMod.addKeyword`.|
+| |EditRelics| | |Register relics here.|With `BaseMod.addRelic`.|
+| |EditStrings| | |Register string files here.|With `BaseMod.loadCustomStringsFile`.<br/>The json-files that centralize/localize text.|
+| |SetUnlocks| | |Register unlocks here.|???|
+| |PostInitialize| | |The game finished initializing.|Called after all Adder-hooks.|
+| | | | | | |
+|___Before___| | | |Called before the event.| |
+| |PreStartGame| | |Before starting or continuing a game.|Before generating/loading the player.|
+| | | | | | |
+|___Pre___| | | |Called right before the event.|Event parameter and event objects can be modified.|
+| |PostCampfire| |boolean|When using a campfire action.<br/>Returning false allows another campfire action.|Occurs before the campfire action effect takes place.<br/>-Don't be confused by the `Post`Campfire.<br/>Cancelling an action calls the hook again.|
+| |MaxHpChange|int amount|int|The max hp of the player changes.<br/>The return value overrides the amount.|Only called for the player, not for monsters.|
+| |OnCardUse|AbstractCard card| |A card is used.| |
+| |OnCreateDescription|String description<br/>AbstractCard card|String|The description for a card is created.<br/>The return value overrides the description for this card.| |
+| |OnPlayerDamaged|int amount<br/>DamageInfo damageInfo|The player takes damage.<br/>The return value overrides the amount.|Called before block is considered.|
+| |OnPlayerLoseBlock|int amount|int|The player loses block.<br/>The return value overrides the amount.|
+| |PreMonsterTurn|AbstractMonster monster|boolean|Before the monster starts his turn.<br/>Returning false skips the monster turn.|Triggered for each monster individually.<br/>Monsters keep the action when skipped.|
+| |PrePotionUse|AbstractPotion potion| |A potion is used.|Is triggered after the target pop-up.|
+| | | | | | |
+|___Post___| | | |Called right before the event.|Event objects can still be modified.|
+| |OnStartBattle| | |AbstractRoom room|A battle started.| |
+| |PostBattle|AbstractRoom room| |A battle ended.|Doesn't trigger when losing a battle.|
+| |PostCreateShopPotion|ArrayList<StorePotion> storePotions<br/>shopScreen shopScreen| |The shop potions were created.|Called for all shop potions at once.<br/>Only called for potions inside the initialization.<br/>- E.g. `The Courier` doesn't trigger it.|
+| |PostCreateShopRelic|ArrayList<StoreRelic> storeRelics<br/>ShopScreen shopScreen| |The shop relics were created.|Called for all shop potions at once.<br/>Only called for relics inside the initialization.<br/>- E.g. `The Courier` doesn't trigger it.|
+| |PostCreateStartingDeck|PlayerClass playerClass<br/>CardGroup cardGroup| |The starting deck was created.|CustomMods can have different impacts:<br/>1) The cardGroup is still the standard deck.<br/>2) The cardGroup is emptied.<br/>3) The cardGroup was edited.<br/><br/>CustomMods can add/remove cards later.|
+| |PostCreateStartingRelics|PlayerClass playerClass<br/>ArrayList<String> startingRelics| |The starting relics were created.<br/>A list of relicIds.|CustomMods can have different impacts:<br/>1) The relic list is still the standard relic.<br/>2) The relic list is emptied.<br/>3) The relic list was edited.<br/>CustomMods can add/remove relics later.|
+| |PostDraw|AbstractCard card| |After a card was drawn.|The card and power draw effects are triggered before.<br/>Relic draw effects are triggered after.|
+| |PostExhaust|AbstractCard card| |Aard was exhausted.|The card is still in hand.<br/>- Before the card exhaust effect is triggered.<br/>After relic and power exhaust effects are triggered.|
+| |PostPotionUse|AbstractPotion potion|A potion has been used.| |
+| |PostPowerApply|AbstractPower power<br/>AbstractCreature target<br/>AbstractCreature source| |A power was applied.|When `ApplyPowerAction` is used.<br/>So sometimes a power can increase its counter without triggering.<br/>- like `Deva`|
+| |PotionGet|AbstractPotion potion| |The player got a potion.| |
+| |RelicGet|AbstractRelic relic| |The player got a relic.|Isn't triggered for the starting relics.|
+| | | | | | |
+|___After___| | | |Called after the event.| |
+| |OnPowersModified| | |A power has been modified.|Applying, Increasing/Reducing, Removing<br/>__Don't imitate__: In the base game sometimes `onModifyPower` is called to compensate the manual applying of a power.|
+| |PostDeath| | |The player died.|Also triggers with `Abandon Run`.|
+| |PostDungeonInitialize| | |The dungeon initialized.| |
+| |PostEnergyRecharge| | |The energy got recharged.| |
+| |StartAct| | |A new act was started.|The player starts a new game or transitions between acts.|
+| |StartGame| | |When starting or continuing a game.|After generating/loading the player.<br/>Before dungeon generation.|
+| | | | | | |
+|___Render___| | | |The game renders the image.|Called once per frame.|
+| |ModelRender|ModelBatch modelBatch<br/>Environment environment|Before the image is rendered.| |Used in conjunction with receiveCameraRender|
+| |PostRender|SpriteBatch spriteBatch| |After everything rendered.|Above everything.|
+| |PreRender<br/>receiveCameraRender|OrthographicCamera camera| |Before the image is rendered.| |
+| |PreRoomRender|SpriteBatch spriteBatch| |Before the room is rendered.|Under the player and monsters, over the background.|
+| |Render|SpriteBatch spriteBatch| |Right before everything is rendered.|Under tips and the cursor, above everything else.|
+| | | | | | |
+|___Update___| | | |The game updates everything.|Called once per frame.|
+| |PostDungeonUpdate| | |The dungeon was updated.| |
+| |PostPlayerUpdate| | |The player was updated.| |
+| |PostUpdate| | |Everything was updated.|Immediately before the input is disposed.|
+| |PreDungeonUpdate| | |Before the dungeon is updated.| |
+| |PrePlayerUpdate| | |Before the player is updated.| |
+| |PreUpdate| | |Before anything updates.|Immediately after the input is read.|
 
-## Rendering
-* `PreRenderSubscriber`
-* `ModelRenderSubscriber` - Used in conjunction with `receiveCameraRender`.
-* `PreRoomRenderSubscriber` - Under the player and monsters, over the background.
-* `RenderSubscriber` - Under tips and the cursor, above everything else.
-* `PostRenderSubscriber` - Above everything.
+## Order
 
-## Gameplay
-* `PostInitializeSubscriber` - One time only, at the end of `CardCrawlGame.initialize()`.
-* `PostDungeonInitializeSubscriber` - After dungeon initialization completes.
-* `StartActSubscriber` - After a new act is started - only occurs when the player transitions between acts **OR** starts a new game and begins the Exordium act.
-* `PostCampfireSubscriber` - After a campfire action is performed. Returning false will allow another action to be performed.
-* `PreStartGameSubscriber` - When starting a new game or continuing, before generating/loading the player.
-* `StartGameSubscriber` - When starting a new game or continuing, after generating/loading the player and before dungeon generation.
-* `PreUpdateSubscriber` - Immediately after input is read.
-* `PostUpdateSubscriber` - Immediately before input is disposed.
-* `PreDungeonUpdateSubscriber` - Called before anything happens in `AbstractDungeon.update()`.
-* `PostDungeonUpdateSubscriber` - Called after everything happens in `AbstractDungeon.update()`.
-* `PrePlayerUpdateSubscriber` - Called before anything happens in `AbstractPlayer.update()`.
-* `PostPlayerUpdateSubscriber` - Called after everything happens in `AbstractPlayer.update()`.
-* `PostBattleSubscriber` - Called after all of the logic is completed in `AbstractRoom.endBattle()`.
-* `OnPowersModifiedSubscriber` - Called after `AbstractDungeon.onModifyPower()`.
-* `PostPowerApplySubscriber`
-* `MaxHPChangeSubscriber` - Immediately before maxHealth is changed for `AbstractCreature`, allows you to change the amount of hp changed.
-* `PostEnergyRechargeSubscriber`
+### Update & Render
+1) PreRenderSubscriber
+2) ModelRenderSubscriber
+3) __Input read__
+4) PreUpdateSubscriber
+5) PreDungeonUpdateSubscriber
+6) PrePlayerUpdateSubscriber
+7) PostPlayerUpdateSubscriber
+8) PostDungeonUpdateSubscriber
+9) PostUpdateSubscriber
+10) __Input disposed__
+11) PreRoomRenderSubscriber
+12) RenderSubscriber
+13) PostRenderSubscriber
 
-## Starting Deck / Relics
-* `PostCreateStartingDeckSubscriber` - Immediately after the character's starting deck is created. Returning true will remove all the cards from the default starting deck. Add the cards you want to be in the starting deck to `cardsToAdd`.
-* `PostCreateStartingRelicsSubscriber` - Immediately after the character's starting relics are created. Returning true will remove all the default relics from the player. Add the relics you want to be in the starting deck to `relicsToAdd`.
-* `RelicGetSubscriber`
-
-## Shop
-* `PostCreateShopRelicSubscriber` - Immediately after the shop generates its relics. Modifying `relics` will change the relics in the shop. `screenInstance` is an instance of the `ShopScreen`.
-* `PostCreateShopPotionSubscriber` - Immediately after the shop generates its potions. Modifying `potions` will change the potions in the shop. `screenInstance` is an instance of the `ShopScreen`.
-
-## Potions
-* `PrePotionUseSubscriber` - Immediately before a potion is used.
-* `PostPotionUseSubscriber` - Immediately after a potion is used.
-* `PotionGetSubscriber` - When the player gets a potion.
-
-## Custom Content
-* `EditCardsSubscriber` - When you should register any cards to add or remove with `BaseMod.addCard` and `BaseMod.removeCard`. Do **NOT** initialize any cards or register any cards to add or remove outside of this handler. Slay the Spire needs some things to be done in certain orders and this handler ensures that happens correctly. Note that removing any cards involved in game events is **undefined behavior** currently.
-* `EditRelicsSubscriber` - When you should register any relics to add or remove with `BaseMod.addRelic` and `BaseMod.removeRelic`. Do **NOT** initialize any relics or register any relics to add or remove outside of this handler. Slay the Spire needs some things to be done in certain orders and this handler ensures that happens correctly. Note that removing any relics involved in game events is **undefined behavior** currently.
-* `EditCharactersSubscriber` - When you should register any characters to add or remove with `BaseMod.addCharacter` and `BaseMod.removeCharacter`. Do **NOT** initialize any characters or register any relics to add or remove outside of this handler. Slay the Spire needs some things to be done in certain orders and this handler ensures that happens correctly. Note that removing the default characters **IS NOT** supported at this time.
-* `SetUnlocksSubscriber` - When you should register any custom unlocks. Note that removing any unlocks that exist in the base game won't work (it shouldn't crash but it won't do anything). Do **NOT** set up any custom unlocks outside of this handler. Slay The Spire needs some things to be done in certain orders and this handler ensures that happens correctly.
-* `AddAudioSubscriber` - When you should register any sounds to be added with `BaseMod.addAudio`. These sounds can then be played like any other sound registered in the SoundMaster class.
-
-# Example
-
-Here is a simple example that shows how you would go about doing something when the player draws a card. For example purposes all that is done is that it logs the card name to the console.
-
-```java
-@SpireInitializer
-public class MyMod implements PostDrawSubscriber {
-	
-        public MyMod() {
-                BaseMod.subscribe(this);
-        }
-
-        public static void initialize() {
-                MyMod mod = new MyMod();
-        }
-
-        @Override
-	public void receivePostDraw(AbstractCard card) {
-		logger.info("card ID: " + card.cardID + " was drawn!");
-	}
-
-}
-```
+### Adder (Initialization)
+1) EditStringsSubscriber
+2) AddAudioSubscriber
+3) EditKeywordsSubscriber
+4) SetUnlocksSubscriber
+5) EditCardsSubscriber
+6) EditRelicsSubscriber
+7) PostCreateStartingRelicsSubscriber
+8) EditCharactersSubscriber
+9) PostInitializeSubscriber
