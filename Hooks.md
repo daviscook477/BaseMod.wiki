@@ -31,6 +31,8 @@ you will throw a `ConcurrentModificationException` which is what happens in Java
 
 To avoid this exception you need to use `BaseMod.unsubscribeLater` which will register your subscriber to be unsubscribed __after__ the bit of code that could throw the exception.
 
+---
+
 ## Overview
 * You can get the Interface with Name+`Subscriber` and the method with `reiceive`+Name.
    * Exceptions are written out.
@@ -52,7 +54,7 @@ To avoid this exception you need to use `BaseMod.unsubscribeLater` which will re
 |EditStrings| | |Register string files here.|With `BaseMod.loadCustomStringsFile`.<br/>The json-files that centralize/localize text.|
 |SetUnlocks| | |Register unlocks here.|???|
 |PostInitialize| | |The game finished initializing.|Called after all Adder-hooks.|
-
+---
 ### Before (Pre)
 * Called before the event.
 
@@ -74,7 +76,7 @@ To avoid this exception you need to use `BaseMod.unsubscribeLater` which will re
 |OnPlayerLoseBlock|int amount|int|The player loses block.<br/>The return value overrides the amount.|
 |PreMonsterTurn|AbstractMonster monster|boolean|Before the monster starts his turn.<br/>Returning false skips the monster turn.|Triggered for each monster individually.<br/>Monsters keep the action when skipped.|
 |PrePotionUse|AbstractPotion potion| |A potion is used.|Is triggered after the target pop-up.|
-
+---
 ### After (Post)
 * Called after the event.
 
@@ -105,7 +107,7 @@ To avoid this exception you need to use `BaseMod.unsubscribeLater` which will re
 |PostPowerApply|AbstractPower power<br/>AbstractCreature target<br/>AbstractCreature source| |A power was applied.|When `ApplyPowerAction` is used.<br/>So sometimes a power can increase its counter without triggering.<br/>- like `Deva`|
 |PotionGet|AbstractPotion potion| |The player got a potion.| |
 |RelicGet|AbstractRelic relic| |The player got a relic.|Isn't triggered for the starting relics.|
-
+---
 ### Render
 * The game renders the image.
 * Called once per frame.
@@ -130,6 +132,8 @@ To avoid this exception you need to use `BaseMod.unsubscribeLater` which will re
 |PreDungeonUpdate| | |Before the dungeon is updated.| |
 |PrePlayerUpdate| | |Before the player is updated.| |
 |PreUpdate| | |Before anything updates.|Immediately after the input is read.|
+
+---
 
 ## Order
 
