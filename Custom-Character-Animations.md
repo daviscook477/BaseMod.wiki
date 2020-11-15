@@ -6,7 +6,11 @@ Dragonbones is primarily designed for skeletal animation, just like Spine and Sp
 
 ![Image example of selecting the armature template](https://i.imgur.com/u1qhbK7.png)
 
-> A note while animating - While Dragonbones has support for multiple points per animation curve, the game engine does not, and will not correctly render your animation curve if you use them. 
+> A few notes while animating -
+
+> Slay the Spire runs animations at 30fps, while Dragonbones defaults to 24fps. Make sure you update that before you start timing!
+
+> While Dragonbones has support for multiple points per animation curve, the game engine does not, and will not correctly render your animation curve if you use them. 
 
 ![Curve with multiple points](https://i.imgur.com/OcYJn2C.png)
 
