@@ -1,3 +1,34 @@
+# Spine/Dragonbones Animations (Game Native) (by [Subcouture](https://github.com/subcouture))
+
+**Spine** is toolkit Megacrit used to create their animations, and thus Spine has the best support within the game engine, with a smaller performance hit compared to both of the options below. However, a license for Spine costs USD99, which is a little outside what most people would like to spend on their Slay the Spire mod. If you already own it for some reason, great! But for the the rest of us, there's **Dragonbones**, which exports to Spine format. **[Grab it here.](https://docs.egret.com/dragonbones/en)** ([Dragonbones is on github too!](https://github.com/DragonBones))
+
+Dragonbones is primarily designed for skeletal animation, just like Spine and Spriter, however you can [work in support for sprite animations as well](http://getting-started-dragonbones.blogspot.com/2018/12/how-to-animate-sequence-of-png.html). Either way, make sure you select armature template when creating your new project - then make your magic!
+
+![Image example of selecting the armature template](https://i.imgur.com/u1qhbK7.png)
+
+> A note while animating - While Dragonbones has support for multiple points per animation curve, the game engine does not, and will not correctly render your animation curve if you use them. 
+
+![Curve with multiple points](https://i.imgur.com/OcYJn2C.png)
+
+> A curve like the example above will instead default to a linear transformation in the game engine. Thus you must unfortunately restrict yourself to only manipulating the starting and ending points of the curve
+
+Once your animation is complete, export using these settings
+
+![Image example of the recommended settings for Dragonbones Export](https://i.imgur.com/eHkQRdm.png)
+
+* **Data Config - Type** must be **Spine**.
+* **Texture Config - Image Type** must be **Texture Atlas**.
+* And while it may not be the case any more, old versions of Dragonbones used to cause issues if **Project Name** was not set to **skeleton**, so keep that in mind.
+ 
+To actually get your animation in game, just like Spriter below, in the constructor for your class **extending** `CustomPlayer` you will call `super()` using the `CustomPlayer` constructor - inserting the relevant data for your custom character. 
+
+![Example of custom character constructor](https://i.imgur.com/bMgWBNz.png)
+
+And then start your animation using
+`AnimationState.TrackEntry e = state.setAnimation(0, "YourAnimationName", true);`
+
+And then you should be good to go!
+
 # Spriter Animations (by https://github.com/kiooeht)
 
 Get **Spriter** from https://brashmonkey.com/ and use it to create your animation. This will require having your character model split up into separate textures so you can move them about individually and some knowledge of skeletal animation. Try taking a look on youtube for "spriter tutorial". This is the official tutorial playlist from BrashMonkey https://www.youtube.com/playlist?list=PL8Vej0NhCcI5sxOT64-Z31LW59VUyAVfr. Once you've made your spriter file, copy it to the resources directory for your mod. Then when defining your class that **extends** `CustomPlayer` when you make your call to `super` you will want to use this constructor:
