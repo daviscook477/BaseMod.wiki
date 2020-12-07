@@ -69,7 +69,7 @@ To avoid this exception you need to use `BaseMod.unsubscribeLater` which will re
 |Name|Parameter|Return|Description|Notes|
 |---|---|---|---|---|
 |PostCampfire| |boolean|When using a campfire action.<br/>Returning false allows another campfire action.|Occurs before the campfire action effect takes place.<br/>-Don't be confused by the `Post`Campfire.<br/>Cancelling an action calls the hook again.|
-|MaxHpChange|int amount|int|The max hp of the player changes.<br/>The return value overrides the amount.|Only called for the player, not for monsters.|
+|MaxHpChange|int amount|int|The max hp of the player changes.<br/>The return value overrides the amount.||
 |OnCardUse|AbstractCard card| |A card is used.| |
 |OnCreateDescription|String description<br/>AbstractCard card|String|The description for a card is created.<br/>The return value overrides the description for this card.| |
 |OnPlayerDamaged|int amount<br/>DamageInfo damageInfo|The player takes damage.<br/>The return value overrides the amount.|Called before block is considered.|
