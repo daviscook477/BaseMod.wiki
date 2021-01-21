@@ -70,22 +70,53 @@ AbstractGameEffect ballEffect = new VfxBuilder(ballTexture, 1.5f)
 | triggerVfxAt | Trigger another (set of) VFX | To trigger a VFX with these functions, you pass in a `BiFunction` |
 | emitEvery | Trigger another VFX periodically | which is called with the current x and y position and returns a new `AbstractGameEffect` |
 | andThen | Start a new phase of the animation | |
+| postRender | Calls a function after rendering each frame | |
+| whenStarted | Calls a function after starting this animation stage | |
+| whenComplete | Calls a function at the end of this animation stage | |
 
 ## Interpolations
 
 Many of the animation methods can take an interpolation paramter. See the [libGDX documentation on Interpolation](https://github.com/libgdx/libgdx/wiki/Interpolation) for some helpful diagrams of the various interpolation types. The following interpolations are provided:
 
-- BOUNCE
-- CIRCLE
-- ELASTIC
-- EXP5
-- EXP10
 - LINEAR
-- SMOOTH
-- SWING
+- BOUNCE
 - BOUNCEIN
+- BOUNCEOUT
+- CIRCLE
 - CIRCLEIN
+- CIRCLEOUT
+- ELASTIC
 - ELASTICIN
+- ELASTICOUT
+- EXP5
 - EXP5IN
+- EXP5OUT
+- EXP10
 - EXP10IN
+- EXP10OUT
+- FADE
+- POW2
+- POW2IN
+- POW2IN_INVERSE
+- POW2OUT
+- POW2OUT_INVERSE
+- POW3
+- POW3IN
+- POW3IN_INVERSE
+- POW3OUT
+- POW3OUT_INVERSE
+- POW4
+- POW4IN
+- POW4OUT
+- POW5
+- POW5IN
+- POW5OUT
+- SINE
+- SINEIN
+- SINEOUT
+- SMOOTH
+- SMOOTH2
+- SMOOTHER
+- SWING
 - SWINGIN
+- SWINGOUT
