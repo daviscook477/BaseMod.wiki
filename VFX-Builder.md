@@ -70,7 +70,7 @@ AbstractGameEffect ballEffect = new VfxBuilder(ballTexture, 1.5f)
 | triggerVfxAt | Trigger another (set of) VFX | To trigger a VFX with these functions, you pass in a `BiFunction` |
 | emitEvery | Trigger another VFX periodically | which is called with the current x and y position and returns a new `AbstractGameEffect` |
 | andThen | Start a new phase of the animation | |
-| postRender | Calls a function after rendering each frame | |
+| postRender | Calls a function after rendering each frame | This can help you do any custom rendering, like text or multiple images |
 | whenStarted | Calls a function after starting this animation stage | |
 | whenComplete | Calls a function at the end of this animation stage | |
 
