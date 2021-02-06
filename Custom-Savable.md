@@ -47,4 +47,4 @@ public Type savedType()
     return new TypeToken</*yourTypeHere*/>(){}.getType();
 }
 ```
-If your savable isn't a card or relic, you must register it by calling `BaseMod.addSaveField(String key, CustomSavableRaw saveField)`.
+If your savable isn't a card, relic, or potion, you must register it by calling `BaseMod.addSaveField(String key, CustomSavableRaw saveField)`.
