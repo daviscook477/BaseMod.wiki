@@ -18,7 +18,8 @@ Too add a rule, you simply pass an instance of `GlowInfo` to `CardBorderGlowMana
 
             @Override
             public String glowID() {
-                //return a string to be used as a unique ID for this glow. It's recommended to follow the usual modding convention of "modname:name"
+                //return a string to be used as a unique ID for this glow.
+                //It's recommended to follow the usual modding convention of "modname:name"
             }
         });
 ```
