@@ -49,6 +49,7 @@ addColor(AbstractCard.CardColor color, Color bgColor, Color backColor, Color fra
 * `frameColor` - frame color
 * `frameOutlineColor` - frame outline color
 * `descBoxColor` - the description box color
+* `trailVfx` - Visual effects trail color
 * `glowColor` - glow color
 * `attackBg` - path to your attack background image (paths start at the root of your jar)
 * `skillBg` - path to your skill background image (paths start at the root of your jar)
