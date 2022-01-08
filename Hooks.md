@@ -34,7 +34,7 @@ To avoid this exception you need to use `BaseMod.unsubscribeLater` which will re
 ---
 
 ## Overview
-* You can get the Interface with Name+`Subscriber` and the method with `reiceive`+Name.
+* You can get the Interface with Name+`Subscriber` and the method with `receive`+Name.
    * Exceptions are written out.
 * Occurence: Before --> Pre --> Post --> After
    * Pre & Post let's you modify the event objects
