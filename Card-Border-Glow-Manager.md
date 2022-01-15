@@ -2,7 +2,7 @@ Basemod offers a feature where you can set "rules" which can change what color a
 
 These rules are unmanaged. Once you add one to the list, it will exist in the game until you remove it from the list yourself, or the game is restarted.
 
-Too add a rule, you simply pass an instance of `GlowInfo` to `CardBorderGlowManager.addGlowInfo`. It can easily be done via a lambda expression, like so:
+To add a rule, you simply pass an instance of `GlowInfo` to `CardBorderGlowManager.addGlowInfo`. It can easily be done via a lambda expression, like so:
 
 ```java
         CardBorderGlowManager.addGlowInfo(new CardBorderGlowManager.GlowInfo() {
