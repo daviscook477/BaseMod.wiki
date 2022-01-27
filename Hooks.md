@@ -61,6 +61,8 @@ To avoid this exception you need to use `BaseMod.unsubscribeLater` which will re
 |Name|Parameter|Return|Description|Notes|
 |---|---|---|---|---|
 |PreStartGame| | |Before starting or continuing a game.|Before generating/loading the player.|
+|OnPlayerTurnStart| | |At start of turn.|Before `GameActionManager.turn` increment.|
+|OnPlayerTurnStartPostDraw| | |At start of turn, after draw cards action is queued.| |
 
 #### Pre
 * Before the event.
