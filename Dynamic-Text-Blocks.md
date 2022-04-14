@@ -16,6 +16,16 @@ The outputs of !Location! are as follows:
 * 2 = Discard Pile
 * 3 = Exhaust Pile
 
+Of note, if the card happens to have Branching Upgrades, the output of !Upgrades! can be positive or negative, as the main upgrade path _increments_ the amount of times it was upgraded, while the second upgrade path _decrements_ it instead:
+* 2 = Upgraded twice (Cards like Searing Blow can be upgraded multiple times)
+* 1 = Upgraded once (or a branching card upgraded via the main upgrade path)
+* 0 = Not upgraded
+* -1 = Branching card upgraded via the second upgrade path
+* -2 = Branching second upgrade path done twice, etc.
+
+By default, branching cards do not allow for mixed multiple upgrades (like a card that can be upgraded multiple times with taking the main path once, then taking the second path on the next upgrade). However, caution should be used on cards that expressly override this limitation to allow this, as the mixed upgrade types can cancel out.
+
+
 ## Checks ##
 The `Check` of a dynamic text block always begins with |, to denote it as a new check, and is compared against the value of the dynamic variable that has been provided. Should a check match, the output of the dynamic text block will be its case. If more than 1 check is matched, the right most match will be returned, with the exception of the default case, which will return if no other case is matched. Should no case be matched, the block will return an empty string.
 
