@@ -26,7 +26,7 @@ public class MyFirstEvent extends AbstractImageEvent {
 
 A more advanced example of a custom event can be found [Here](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/java/infinitespire/events/EmptyRestSite.java)
 
-[BaseMod also provides an abstract class `PhasedEvent` which can simplify the process of making events.](phasedevent) It also makes the creation of events with combat involved (like the Colosseum) easier, as it provides customization regarding rewards and how the event proceeds after combat. To make an event with combat otherwise would require you to create patches for your event to work correctly.
+[BaseMod also provides an abstract class `PhasedEvent` which can simplify the process of making events.](#phasedevent) It also makes the creation of events with combat involved (like the Colosseum) easier, as it provides customization regarding rewards and how the event proceeds after combat. To make an event with combat otherwise would require you to create patches for your event to work correctly.
 
 # Adding the Event
 
@@ -139,3 +139,5 @@ This example uses Strings for each key, but you can use anything.
 The last type of phase (unused in this example) is InteractionPhase. It should be used for things like the card matching game, as it allows you to update/render in any way you wish to process the player's input.
 
 In general: When a phase ends, it should call `transitionKey` to move to another phase, or `openMap` to end the event. If neither happens, your event will cause a softlock.
+
+A more complex example can be found [here](https://github.com/erasels/MtSAnniversary-BattleTowers/blob/main/BattleTowers/src/main/java/BattleTowers/events/CoolExampleEvent.java).
