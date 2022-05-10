@@ -26,6 +26,8 @@ public class MyFirstEvent extends AbstractImageEvent {
 
 A more advanced example of a custom event can be found [Here](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/java/infinitespire/events/EmptyRestSite.java)
 
+[BaseMod also provides an abstract class `PhasedEvent` which can simplify the process of making events.](phasedevent) It also makes the creation of events with combat involved (like the Colosseum) easier, as it provides customization regarding rewards and how the event proceeds after combat. To make an event with combat otherwise would require you to create patches for your event to work correctly.
+
 # Adding the Event
 
 Now that you have created your event, you will want to add that event to one of the games event pools. Thankfully that process is now handled by BaseMod.
@@ -90,3 +92,50 @@ new AddEventParams.Builder(MySecondEvent.ID, MySecondEvent.class).dungeonID(TheC
    `EventType.SHRINE` : Shrines can be seen once per act (but are added back to the list when save and quit occurs). Shrines are also rarer than normal events.
 
    `EventType.OVERRIDE/EventType.FULL_REPLACE` : As described for `overrideEvent`. If this type is used but an override event is not specified, it will be treated as a normal event.
+
+# PhasedEvent
+
+https://github.com/daviscook477/BaseMod/blob/master/mod/src/main/java/basemod/abstracts/events/PhasedEvent.java
+
+In a normal event, you process input by determining what button was pressed by index and also the current screen ID.
+
+The PhasedEvent class treats each individual interaction as a separate "phase" which can have their properties individually defined.
+
+```java
+public class PhasedEventExample extends PhasedEvent {
+    public static final String ID = "Phased Event Example";
+    //These eventStrings should be defined in a json file and loaded in your main mod file. See https://github.com/daviscook477/BaseMod/wiki/Custom-Strings
+    private static final EventStrings eventStrings = CardCrawlGame.languagePack.getEventString(ID);
+    private static final String[] DESCRIPTIONS = eventStrings.DESCRIPTIONS;
+    private static final String[] OPTIONS = eventStrings.OPTIONS;
+    private static final String title = eventStrings.NAME;
+
+    public PhasedEventExample() {
+        super(ID, title, "img/events/eventpicture.png");
+        
+        //This is where you define all the event's phases.
+        registerPhase("Start", new TextPhase("Body Text").addOption("Option 1", (i)->transitionKey("Phase 2")).addOption("Option 2", (i)->transitionKey("Phase 3")));
+        //This example registers a TextPhase, which is the standard event screen with some text and buttons you can click.
+        //The event's text should be from DESCRIPTIONS and OPTIONS. For this example, it will have two buttons labeled "Option 1" and "Option 2", which will take you to Phase 2 and Phase 3 respectively.
+
+        registerPhase("Phase 2", new TextPhase(DESCRIPTIONS[0]).addOption(OPTIONS[0], (i)->openMap()));
+        //This is another TextPhase with only one option, which will open the map, which ends the event.
+
+        registerPhase("Phase 3", new CombatPhase(MonsterHelper.CULTIST_ENC)
+                .addRewards(true, (room)->room.addRelicToRewards(AbstractRelic.RelicTier.RARE))
+                .setNextKey("Phase 2"));
+        //This will cause the player to enter combat when Phase 3 starts.
+        //The combat will have a card reward and a random rare relic reward.
+        //After combat ends, it will transition to Phase 2.
+        //CombatPhase has many customization options. Look at the class for details.
+
+        //This sets the starting point of the event.
+        transitionKey("Start");
+    }
+}
+```
+
+This example uses Strings for each key, but you can use anything.
+The last type of phase (unused in this example) is InteractionPhase. It should be used for things like the card matching game, as it allows you to update/render in any way you wish to process the player's input.
+
+In general: When a phase ends, it should call `transitionKey` to move to another phase, or `openMap` to end the event. If neither happens, your event will cause a softlock.
