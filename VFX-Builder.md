@@ -76,7 +76,7 @@ AbstractGameEffect ballEffect = new VfxBuilder(ballTexture, 1.5f)
 
 ## Interpolations
 
-Many of the animation methods can take an interpolation paramter. See the [libGDX documentation on Interpolation](https://github.com/libgdx/libgdx/wiki/Interpolation) for some helpful diagrams of the various interpolation types. The following interpolations are provided:
+Many of the animation methods can take an interpolation paramter. See the [libGDX documentation on Interpolation](https://libgdx.com/wiki/math-utils/interpolation) for some helpful diagrams of the various interpolation types. The following interpolations are provided:
 
 - LINEAR
 - BOUNCE
