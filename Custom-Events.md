@@ -93,6 +93,8 @@ new AddEventParams.Builder(MySecondEvent.ID, MySecondEvent.class).dungeonID(TheC
 
    `EventType.OVERRIDE/EventType.FULL_REPLACE` : As described for `overrideEvent`. If this type is used but an override event is not specified, it will be treated as a normal event.
 
+* `endsWithRewardsUI(bool value)` : If your event ends with rewards UI, which usually means the event ends with a combat, you should set the value to true. Thus, when you click "Skip Rewards" button, the rewards UI won't close and map UI will popup. You can go back to rewards from map UI after that.
+
 # PhasedEvent
 
 https://github.com/daviscook477/BaseMod/blob/master/mod/src/main/java/basemod/abstracts/events/PhasedEvent.java
