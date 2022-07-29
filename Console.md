@@ -1,6 +1,6 @@
 # Opening
 
-Use the `` ` `` key to open the console. This keybind can be changed in the settings for **BaseMod**.
+Use the `` ` `` key to open the console. The console must be enabled in the in-game mod config for BaseMod. The keybind can also be changed in the config.
 
 # Commands
 
