@@ -1,9 +1,9 @@
 Cards can be tagged with arbitrary tags to keep track of flags on cards.
 
-**As of Slay the Spire version 10-04-2018, the base game includes a card tag system. If you were using the BaseMod system, you will have to convert. The old BaseMod card tag system still works for backwards compatibility.**
-
 To add a tag to a card, use `card.tags.add(TAG)`. <br/>
 You can check if a card has a tag with `card.hasTag(TAG)`.
+
+**As of Slay the Spire version 10-04-2018, the base game includes a card tag system. If you were using the BaseMod system before this time, you will have to convert. The old BaseMod card tag system still works for backwards compatibility.**
 
 ## Default Tags
 Slay the Spire comes with some tags by default:
