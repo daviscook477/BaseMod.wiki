@@ -98,7 +98,7 @@ DynamicTextBlocks.registerCustomCheck("YourMod:hasStrength"), card -> {
 });
 ```
 
-To then use this check in your card we can add a dynamic text block using the name of your custom check, and what text to add for the -1, 0, and 1 output values we set it return. Do note that it follows the same format as using a dynamic variable and is wrapped in `!`.
+To then use this check in your card we can add a dynamic text block using the name of your custom check, and what text to add for the -1, 0, and 1 output values we set it to return. Do note the name follows the same format as using a dynamic variable and is wrapped in `!`.
 ```json
   "${ModID}:Strike": {
     "NAME": "Strike",
