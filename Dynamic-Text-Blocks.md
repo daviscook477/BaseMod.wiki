@@ -78,3 +78,40 @@ If you are a translator and the mod you are working with uses dynamic text for p
 "Note that you will need to put the value you care about (total damage, cards played, skills in hand, etc.) into a dynamic variable for this to work."
 "DESCRIPTION": "{@@}Deal !D! damage for each Skill played this turn.{!Location!|0= NL (Deals !M10Robot:SecondDamage! damage)}"
 ```
+
+# Custom Checks
+There may be a time where you need to dynamically use text, but simply using a dynamic variable is insufficient. For this, you can define your own functions to use in dynamic text, where you can control the output of the function for the checks you need.
+
+To begin, call the `DynamicTextBlocks.registerCustomCheck()` method in your main mod file (receivePostInitialize or receiveEditCards are good candidate locations to do this). This method takes a `String`, which will be the identifier to your custom function, and a `Function<AbstractCard, Integer>` which allows you to input a lambda that takes a card and returns what values your function will output. As an example, the following custom check will be named `YourMod:hasStrength` and will return 1 if the payer happens to have the positive Strength power, -1 if they happen to have negative Strength, and 0 if they do not have Strength (or if the player does not exist).
+
+```java
+DynamicTextBlocks.registerCustomCheck("YourMod:hasStrength"), card -> {
+    if (AbstractDungeon.player != null && AbstractDungeon.player.hasPower(StrengthPower.POWER_ID)) {
+        if (AbstractDungeon.player.getPower(StrengthPower.POWER_ID).amount > 0) {
+            return 1;
+        }
+        return -1;
+    }
+    return 0;
+});
+```
+
+To then use this check in your card we can add a dynamic text block using the name of your custom check, and what text to add for the -1, 0, and 1 output values it can return:
+```json
+  "${ModID}:Strike": {
+    "NAME": "Strike",
+    "DESCRIPTION": "{@@}Deal !D! damage.{!YourMod:hasStrength!|1= NL I am very strong!|-1 = NL Plz don't hurt me.}"
+  }
+```
+An advantage of having full control over the output values is that it allows you to define any level of complexity for your cases. For example, should you want the previous example to only show the Strength related flavor text while in your hand, you can add that restriction to your function like so:
+```java
+DynamicTextBlocks.registerCustomCheck("YourMod:hasStrength"), card -> {
+    if (AbstractDungeon.player != null && AbstractDungeon.player.hasPower(StrengthPower.POWER_ID) && AbstractDungeon.player.hand.contains(card)) {
+        if (AbstractDungeon.player.getPower(StrengthPower.POWER_ID).amount > 0) {
+            return 1;
+        }
+        return -1;
+    }
+    return 0;
+});
+```
