@@ -82,7 +82,9 @@ If you are a translator and the mod you are working with uses dynamic text for p
 # Custom Checks
 There may be a time where you need to dynamically use text, but simply using a dynamic variable is insufficient. For this, you can define your own functions to use in dynamic text, where you can control the output of the function for the checks you need.
 
-To begin, call the `DynamicTextBlocks.registerCustomCheck()` method in your main mod file (receivePostInitialize or receiveEditCards are good candidate locations to do this). This method takes a `String`, which will be the identifier to your custom function, and a `Function<AbstractCard, Integer>` which allows you to input a lambda that takes a card and returns what values your function will output. As an example, the following custom check will be named `YourMod:hasStrength` and will return 1 if the payer happens to have the positive Strength power, -1 if they happen to have negative Strength, and 0 if they do not have Strength (or if the player does not exist).
+To begin, call the `DynamicTextBlocks.registerCustomCheck()` method in your main mod file (receivePostInitialize or receiveEditCards are good candidate locations to do this). This method takes a `String`, which will be the identifier to your custom function, and a `Function<AbstractCard, Integer>` which allows you to input a lambda that takes a card and returns what values your function will output. 
+
+As an example, the following custom check will be named `YourMod:hasStrength` and will return 1 if the payer happens to have the positive Strength power, -1 if they happen to have negative Strength, and 0 if they do not have Strength (or if the player does not exist).
 
 ```java
 DynamicTextBlocks.registerCustomCheck("YourMod:hasStrength"), card -> {
@@ -96,7 +98,7 @@ DynamicTextBlocks.registerCustomCheck("YourMod:hasStrength"), card -> {
 });
 ```
 
-To then use this check in your card we can add a dynamic text block using the name of your custom check, and what text to add for the -1, 0, and 1 output values it can return:
+To then use this check in your card we can add a dynamic text block using the name of your custom check, and what text to add for the -1, 0, and 1 output values we set it return. Do note that it follows the same format as using a dynamic variable and is wrapped in `!`.
 ```json
   "${ModID}:Strike": {
     "NAME": "Strike",
