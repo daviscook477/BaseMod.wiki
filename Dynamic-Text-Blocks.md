@@ -17,6 +17,7 @@ The outputs of !Location! are as follows:
 * 2 = Discard Pile
 * 3 = Exhaust Pile
 * 4 = A card rendered mid run that is not owned by the player (such as in shops, events, reward screens)
+
 Of note, if the card happens to have Branching Upgrades, the output of !Upgrades! can be positive or negative, as the main upgrade path _increments_ the amount of times it was upgraded, while the second upgrade path _decrements_ it instead:
 * 2 = Upgraded twice (Cards like Searing Blow can be upgraded multiple times)
 * 1 = Upgraded once (or a branching card upgraded via the main upgrade path)
