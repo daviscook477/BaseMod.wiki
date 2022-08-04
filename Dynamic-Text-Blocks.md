@@ -10,12 +10,13 @@ The `Variable` in any dynamic text block is written exactly like using any dynam
 
 As !Location! and !Upgrades! are not actual dynamic variables, they instead return where the card is, or how many times the card has been upgraded.
 The outputs of !Location! are as follows:
-* -1 = Master Deck, Compendium, Limbo, or anywhere that isnt your Hand, Draw, Discard, or Exhaust
-* 0 = Hand
+* -2 = Compendium, or otherwise rendered while not actively in a run
+* -1 = Master Deck
+* 0 = Hand, Limbo
 * 1 = Draw Pile
 * 2 = Discard Pile
 * 3 = Exhaust Pile
-
+* 4 = A card rendered mid run that is not owned by the player (such as in shops, events, reward screens)
 Of note, if the card happens to have Branching Upgrades, the output of !Upgrades! can be positive or negative, as the main upgrade path _increments_ the amount of times it was upgraded, while the second upgrade path _decrements_ it instead:
 * 2 = Upgraded twice (Cards like Searing Blow can be upgraded multiple times)
 * 1 = Upgraded once (or a branching card upgraded via the main upgrade path)
