@@ -54,8 +54,8 @@ public class MyScreen extends CustomScreen
 	}
 	
 	// Note that this can be private and take any parameters you want.
-	// When you call openCustomScreen it finds the first method named "open" and calls it with
-	// whatever arguments were passed to it.
+	// When you call openCustomScreen it finds the first method named "open"
+	// and calls it with whatever arguments were passed to it.
 	private void open(String foo, AbstractCard bar)
 	{
 		AbstractDungeon.previousScreen = AbstractDungeon.screen;
