@@ -62,7 +62,7 @@ The method should be called as
 Additional methods to add more conditions should be appended on the builder before the `create()` call. For example:
 
 ```java
-new AddEventParams.Builder(MySecondEvent.ID, MySecondEvent.class).dungeonID(TheCity.ID).create()
+BaseMod.addEvent(new AddEventParams.Builder(MySecondEvent.ID, MySecondEvent.class).dungeonID(TheCity.ID).create());
 ```
 
 ### Builder methods:
