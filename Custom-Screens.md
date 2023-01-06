@@ -48,7 +48,7 @@ public class MyScreen extends CustomScreen
 	}
 	
 	@Override
-	public AbstractDungeon.CurrentScreen curScreent()
+	public AbstractDungeon.CurrentScreen curScreen()
 	{
 		return Enum.MY_SCREEN;
 	}
