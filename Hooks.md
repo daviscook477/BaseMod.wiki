@@ -75,7 +75,7 @@ To avoid this exception you need to use `BaseMod.unsubscribeLater` which will re
 |OnCardUse|AbstractCard card| |A card is used.| |
 |OnCreateDescription|String description<br/>AbstractCard card|String|The description for a card is created.<br/>The return value overrides the description for this card.| |
 |OnPlayerDamaged|int amount<br/>DamageInfo damageInfo|The player takes damage.<br/>The return value overrides the amount.|Called before block is considered.|
-|OnPlayerLoseBlock|int amount|int|The player loses block.<br/>The return value overrides the amount.|
+|OnPlayerLoseBlock|int amount|int|The player loses block at the end of their turn. (For Barricade/Caliper like effects)<br/>The return value overrides the amount.|
 |PreMonsterTurn|AbstractMonster monster|boolean|Before the monster starts his turn.<br/>Returning false skips the monster turn.|Triggered for each monster individually.<br/>Monsters keep the action when skipped.|
 |PrePotionUse|AbstractPotion potion| |A potion is used.|Is triggered after the target pop-up.|
 ---
