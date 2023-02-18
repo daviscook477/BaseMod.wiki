@@ -58,7 +58,8 @@ public class MyScreen extends CustomScreen
 	// and calls it with whatever arguments were passed to it.
 	private void open(String foo, AbstractCard bar)
 	{
-		AbstractDungeon.previousScreen = AbstractDungeon.screen;
+                if (AbstractDungeon.screen != AbstractDungeon.CurrentScreen.NONE)
+                        AbstractDungeon.previousScreen = AbstractDungeon.screen;
 		// Call reopen in this example because the basics of
 		// setting the current screen are the same across both
 		reopen();
