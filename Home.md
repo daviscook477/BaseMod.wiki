@@ -41,5 +41,6 @@ Take a look around the wiki to learn the specifics of exactly what BaseMod has t
 * https://github.com/daviscook477/BaseMod/wiki/Custom-Keywords
 * https://github.com/daviscook477/BaseMod/wiki/Custom-Potions
 * https://github.com/daviscook477/BaseMod/wiki/Mod-Badges
+* https://github.com/daviscook477/BaseMod/wiki/Decompiling-Your-Game
 * https://github.com/daviscook477/BaseMod/wiki/Examples
 * https://github.com/daviscook477/BaseMod/wiki/FAQ
