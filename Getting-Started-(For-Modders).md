@@ -1,2 +1,2 @@
-# [The Default Guide](https://github.com/Gremious/StS-DefaultModBase/wiki)
-[The Default Guide](https://github.com/Gremious/StS-DefaultModBase/wiki) is the new de facto guide on how to get started modding and has replaced the guide that used to be here.
+# [BasicMod](https://github.com/Alchyr/BasicMod/wiki)
+[BasicMod](https://github.com/Alchyr/BasicMod/wiki) is the current recommended starting point for modding and has replaced the guide that used to be here.
