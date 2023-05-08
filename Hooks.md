@@ -120,7 +120,7 @@ To avoid this exception you need to use `BaseMod.unsubscribeLater` which will re
 |PostRender|SpriteBatch spriteBatch| |After everything rendered.|Above everything.|
 |PreRender<br/>receiveCameraRender|OrthographicCamera camera| |Before the image is rendered.| |
 |PreRoomRender|SpriteBatch spriteBatch| |Before the room is rendered.|Under the player and monsters, over the background.|
-|Render|SpriteBatch spriteBatch| |Right before everything is rendered.|Under tips and the cursor, above everything else. Make sure to call "spritebatch.setColor(Color.WHITE);" before drawing anything, or else it won't appear.|
+|Render|SpriteBatch spriteBatch| |Right before everything is rendered.|Under tips and the cursor, above everything else. Make sure to call `spritebatch.setColor(Color.WHITE);` before drawing anything, or else it won't appear.|
 
 ### Update
 * The game updates something.
