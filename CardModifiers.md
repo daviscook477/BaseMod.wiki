@@ -29,7 +29,7 @@ At the very basic level, you implement an ID string by Overriding the method `id
 
 # Inherent Modifiers
 
-Some features that `AbstractCardModifier` offer are things that you might want to make as part of a card, since it would be harder to implement it otherwise. You can easily put a regular modifier on the card that does what you want, but you may be concerned about how another mod might interact with your modifier, perhaps removing it and causing your card to no longer function correctly. For example, if you wanted a card to always able be cast with HP if you don't have the energy for it, you might use the CardModifier feature for that, but that modifier would also Override `isInherent()` and return true, in order to prevent the modifier from being copied, removed, or otherwise manipulated.
+Some features that `AbstractCardModifier` offer are things that you might want to make as part of a card, since it would be harder to implement it otherwise. For example, if you wanted a card to always able be cast with HP if you don't have the energy for it, you might use the CardModifier feature for that, but that modifier would also Override `isInherent()` and return true, in order to prevent the modifier from being copied, removed, or otherwise manipulated. If, for example, a card modifier was added to a card in its own constructor and the modifier was not inherent, that modifier would get duplicated every time the card gets added to your deck at the start of combat!
 
 # Priority
 
