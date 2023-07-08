@@ -23,7 +23,7 @@ You should generally only use BaseMod subscribers in your main mod file (the one
 * `BaseMod.unsubscribeFrom...(this)`
 
 ### UnsubscribeLater
-Sometimtes you need to unsubscribe from an event after it's triggered once. Maybe you want listen only for the first time the event is triggered.
+Sometimes you need to unsubscribe from an event after it's triggered once. Maybe you want listen only for the first time the event is triggered.
 
 In that case you're going to want to `unsubscribe` from a hook __in__ the callback method for the hook. 
 However if you were to directly call `BaseMod.unsubscribe` in your `recieve...` method 
@@ -76,7 +76,7 @@ To avoid this exception you need to use `BaseMod.unsubscribeLater` which will re
 |OnCreateDescription|String description<br/>AbstractCard card|String|The description for a card is created.<br/>The return value overrides the description for this card.| |
 |OnPlayerDamaged|int amount<br/>DamageInfo damageInfo|The player takes damage.<br/>The return value overrides the amount.|Called before block is considered.|
 |OnPlayerLoseBlock|int amount|int|The player loses block at the end of their turn. (For Barricade/Caliper like effects)<br/>The return value overrides the amount.|
-|PreMonsterTurn|AbstractMonster monster|boolean|Before the monster starts his turn.<br/>Returning false skips the monster turn.|Triggered for each monster individually.<br/>Monsters keep the action when skipped.|
+|PreMonsterTurn|AbstractMonster monster|boolean|Before the monster starts its turn.<br/>Returning false skips the monster turn.|Triggered for each monster individually.<br/>Monsters keep the action when skipped.|
 |PrePotionUse|AbstractPotion potion| |A potion is used.|Is triggered after the target pop-up.|
 ---
 ### After (Post)
