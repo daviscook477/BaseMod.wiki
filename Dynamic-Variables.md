@@ -44,7 +44,7 @@ public class MyVariable extends DynamicVariable
     public boolean upgraded(AbstractCard card)
     {
         return myBoolean;
-        // Set to true if this value is changed on upgrade
+        // Should return true if the card was upgraded and the value was changed
     }
 ```
 
