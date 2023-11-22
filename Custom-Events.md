@@ -99,9 +99,9 @@ BaseMod.addEvent(new AddEventParams.Builder(MySecondEvent.ID, MySecondEvent.clas
 
 https://github.com/daviscook477/BaseMod/blob/master/mod/src/main/java/basemod/abstracts/events/PhasedEvent.java
 
-In a normal event, you process input by determining what button was pressed by index and also the current screen ID.
+In a normal event, you process input in the `buttonEffect` method by determining what button was pressed based on the button's index and the current screen ID.
 
-The PhasedEvent class treats each individual interaction as a separate "phase" which can have their properties individually defined.
+The `PhasedEvent` class treats each individual interaction as a separate "phase" which can have their properties individually defined, with the `buttonEffect` method handled by the `PhasedEvent` class.
 
 ```java
 public class PhasedEventExample extends PhasedEvent {
