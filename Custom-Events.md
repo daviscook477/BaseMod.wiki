@@ -10,7 +10,7 @@ public class MyFirstEvent extends AbstractImageEvent {
     //This isn't technically needed but it becomes useful later
     public static final String ID = "My First Event";
 
-    public MyFirstEvent(){
+    public MyFirstEvent() {
         super(ID, "My body text", "img/events/eventpicture.png");
         
         //This is where you would create your dialog options
