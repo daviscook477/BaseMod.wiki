@@ -69,11 +69,11 @@ public class YourCommand extends ConsoleCommand {
         maxExtraTokens = 2; //How many additional words can come after this one. If unspecified, maxExtraTokens = 1.
         minExtraTokens = 0; //How many additional words have to come after this one. If unspecified, minExtraTokens = 0.
         requiresPlayer = true; //if true, means the command can only be executed if during a run. If unspecified, requiresplayer = false.
-        simplecheck = true;
+        simpleCheck = true;
         /**
          * If this flag is true and you don't implement your own logic overriding the command syntax check function, it checks if what is typed in is in the options you said the command has.
          * Note that this only applies to the autocompletion feature of the console, and has no bearing on what the command does when executed!
-         * If unspecified, simplecheck = false.
+         * If unspecified, simpleCheck = false.
         */
 
         
@@ -111,7 +111,7 @@ What extraOptions returns will be displayed in the autocompletion feature the co
             complete = true;
             /**
              * Setting complete to true displays "Command is complete" in the autocomplete window.
-             * This is not necessary if "simplecheck = true" in the constructor and you don't have additional logic for it!
+             * This is not necessary if "simpleCheck = true" in the constructor and you don't have additional logic for it!
             */
         }
         
