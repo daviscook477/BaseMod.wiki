@@ -6,15 +6,18 @@ Here is a very simple example of an event.
 
 ```java
 public class MyFirstEvent extends AbstractImageEvent {
-
-    //This isn't technically needed but it becomes useful later
     public static final String ID = "My First Event";
+    private static final EventStrings eventStrings = CardCrawlGame.languagePack.getEventString(ID);
+    //This text should be set up through loading an event localization json file
+    private static final String[] DESCRIPTIONS = eventStrings.DESCRIPTIONS;
+    private static final String[] OPTIONS = eventStrings.OPTIONS;
+    private static final String NAME = eventStrings.NAME;
 
     public MyFirstEvent() {
-        super(ID, "My body text", "img/events/eventpicture.png");
+        super(NAME, DESCRIPTIONS[0], "img/events/eventpicture.png");
         
         //This is where you would create your dialog options
-        this.imageEventText.setDialogOption("My Dialog Option"); //This adds the option to a list of options
+        this.imageEventText.setDialogOption(OPTIONS[0]); //This adds the option to a list of options
     }
 
     @Override
@@ -113,7 +116,7 @@ public class PhasedEventExample extends PhasedEvent {
     private static final String title = eventStrings.NAME;
 
     public PhasedEventExample() {
-        super(ID, title, "img/events/eventpicture.png");
+        super(ID, title, "img/events/eventpicture.png"); //Note, this constructor is different than that of a normal event.
         
         //This is where you define all the event's phases.
         registerPhase("Start", new TextPhase("Body Text").addOption("Option 1", (i)->transitionKey("Phase 2")).addOption("Option 2", (i)->transitionKey("Phase 3")));
