@@ -104,7 +104,7 @@ To avoid this exception you need to use `BaseMod.unsubscribeLater` which will re
 |PostCreateStartingDeck|PlayerClass playerClass<br/>CardGroup cardGroup| |The starting deck was created.|CustomMods can have different impacts:<br/>1) The cardGroup is still the standard deck.<br/>2) The cardGroup is emptied.<br/>3) The cardGroup was edited.<br/><br/>CustomMods can add/remove cards later.|
 |PostCreateStartingRelics|PlayerClass playerClass<br/>ArrayList<String> startingRelics| |The starting relics were created.<br/>A list of relicIds.|CustomMods can have different impacts:<br/>1) The relic list is still the standard relic.<br/>2) The relic list is emptied.<br/>3) The relic list was edited.<br/>CustomMods can add/remove relics later.|
 |PostDraw|AbstractCard card| |After a card was drawn.|The card and power draw effects are triggered before.<br/>Relic draw effects are triggered after.|
-|PostExhaust|AbstractCard card| |Aard was exhausted.|The card is still in hand.<br/>- Before the card exhaust effect is triggered.<br/>After relic and power exhaust effects are triggered.|
+|PostExhaust|AbstractCard card| |Card was exhausted.|The card is still in hand.<br/>- Before the card exhaust effect is triggered.<br/>After relic and power exhaust effects are triggered.|
 |PostPotionUse|AbstractPotion potion|A potion has been used.| |
 |PostPowerApply|AbstractPower power<br/>AbstractCreature target<br/>AbstractCreature source| |A power was applied.|When `ApplyPowerAction` is used.<br/>So sometimes a power can increase its counter without triggering.<br/>- like `Deva`|
 |PotionGet|AbstractPotion potion| |The player got a potion.| |
