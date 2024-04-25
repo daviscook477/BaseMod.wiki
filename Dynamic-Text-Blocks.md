@@ -38,6 +38,7 @@ The formatting options for checks are as follows:
 * Less Than: |<2=Single
 * Divisible By: |%2=Even
 * Ends With: |&5=Happens to end in a 5
+* Repeat: |repeat=Similar to @, but repeat M times
 
 To save on space, multiple checks can be separated by commas: |%2,%3=Divisible by 2 or 3
 
