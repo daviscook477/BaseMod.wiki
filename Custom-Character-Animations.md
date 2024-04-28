@@ -8,6 +8,8 @@ Dragonbones is primarily designed for skeletal animation, just like Spine and Sp
 
 > A few notes while animating -
 
+> The point where the lines cross should be the "floor" of the animation.
+
 > Slay the Spire runs animations at 30fps, while Dragonbones defaults to 24fps. Make sure you update that before you start timing!
 
 > While Dragonbones has support for multiple points per animation curve, the game engine does not, and will not correctly render your animation curve if you use them. 
