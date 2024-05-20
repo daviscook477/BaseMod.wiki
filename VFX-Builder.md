@@ -16,7 +16,7 @@ has a yellow color, gets faster as it travels, and rotates clockwise.
 AbstractGameEffect shootStar = new VfxBuilder(ImageMaster.TINY_STAR, p.drawX, m.hb.cY, 0.8f)
     .scale(0.8f, 2.2f, VfxBuilder.Interpolations.SWING)
     .setColor(Color.GOLD)
-    .xRange(p.drawX, m.drawX, VfxBuilder.Interpolations.EXP5IN)
+    .moveX(p.drawX, m.drawX, VfxBuilder.Interpolations.EXP5IN)
     .rotate(-400f)
     .build()
 ```
@@ -24,7 +24,7 @@ AbstractGameEffect shootStar = new VfxBuilder(ImageMaster.TINY_STAR, p.drawX, m.
 Drop a rock from above. It bounces, and fades in and out. It also plays a sound partway through.
 ```java
 AbstractGameEffect rockEffect = new VfxBuilder(rockTexture, m.hb.cX, 0f, 2f)
-    .yRange(Settings.HEIGHT, m.hb.y + m.hb.height / 6, VfxBuilder.Interpolations.BOUNCE)
+    .moveY(Settings.HEIGHT, m.hb.y + m.hb.height / 6, VfxBuilder.Interpolations.BOUNCE)
     .fadeIn(0.25f)
     .fadeOut(0.25f)
     .setScale(1.25f * m.hb.width / t.getWidth())
