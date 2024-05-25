@@ -28,7 +28,7 @@ AbstractGameEffect rockEffect = new VfxBuilder(rockTexture, m.hb.cX, 0f, 2f)
     .fadeIn(0.25f)
     .fadeOut(0.25f)
     .setScale(1.25f * m.hb.width / t.getWidth())
-    .playSoundAt("BLUNT_HEAVY", 0.35f)
+    .playSoundAt(0.35f,"BLUNT_HEAVY")
     .build();
 ```
 
