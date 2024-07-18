@@ -24,11 +24,11 @@ There are currently hooks to deal with:
 Take a look around the wiki to learn the specifics of exactly what BaseMod has to offer.
 
 ## Console
-* https://github.com/daviscook477/BaseMod/wiki/Console
+* [Console](https://github.com/daviscook477/BaseMod/wiki/Console)
 
 ## Installation and Requirements
-* https://github.com/daviscook477/BaseMod/wiki/Installation
-* https://github.com/daviscook477/BaseMod/wiki/Requirements
+* [Installation](https://github.com/daviscook477/BaseMod/wiki/Installation)
+* [Requirements](https://github.com/daviscook477/BaseMod/wiki/Requirements)
 
 ## For Modders
 * [Getting Started (For Modders)](https://github.com/daviscook477/BaseMod/wiki/Getting-Started-(For-Modders))
