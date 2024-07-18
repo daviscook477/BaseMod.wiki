@@ -31,16 +31,16 @@ Take a look around the wiki to learn the specifics of exactly what BaseMod has t
 * https://github.com/daviscook477/BaseMod/wiki/Requirements
 
 ## For Modders
-* https://github.com/daviscook477/BaseMod/wiki/Getting-Started-(For-Modders)
-* https://github.com/daviscook477/BaseMod/wiki/Hooks
-* https://github.com/daviscook477/BaseMod/wiki/Custom-Cards
-* https://github.com/daviscook477/BaseMod/wiki/Custom-Colors
-* https://github.com/daviscook477/BaseMod/wiki/Custom-Characters
-* https://github.com/daviscook477/BaseMod/wiki/Custom-Events
-* https://github.com/daviscook477/BaseMod/wiki/Custom-Relics
-* https://github.com/daviscook477/BaseMod/wiki/Custom-Keywords
-* https://github.com/daviscook477/BaseMod/wiki/Custom-Potions
-* https://github.com/daviscook477/BaseMod/wiki/Mod-Badges
-* https://github.com/daviscook477/BaseMod/wiki/Decompiling-Your-Game
-* https://github.com/daviscook477/BaseMod/wiki/Examples
-* https://github.com/daviscook477/BaseMod/wiki/FAQ
+* [Getting Started (For Modders)](https://github.com/daviscook477/BaseMod/wiki/Getting-Started-(For-Modders))
+* [Hooks](https://github.com/daviscook477/BaseMod/wiki/Hooks)
+* [Custom Cards](https://github.com/daviscook477/BaseMod/wiki/Custom-Cards)
+* [Custom Colors](https://github.com/daviscook477/BaseMod/wiki/Custom-Colors)
+* [Custom Characters](https://github.com/daviscook477/BaseMod/wiki/Custom-Characters)
+* [Custom Events](https://github.com/daviscook477/BaseMod/wiki/Custom-Events)
+* [Custom Relics](https://github.com/daviscook477/BaseMod/wiki/Custom-Relics)
+* [Custom Keywords](https://github.com/daviscook477/BaseMod/wiki/Custom-Keywords)
+* [Custom Potions](https://github.com/daviscook477/BaseMod/wiki/Custom-Potions)
+* [Mod Badges](https://github.com/daviscook477/BaseMod/wiki/Mod-Badges)
+* [Decompiling Your Game](https://github.com/daviscook477/BaseMod/wiki/Decompiling-Your-Game)
+* [Examples](https://github.com/daviscook477/BaseMod/wiki/Examples)
+* [FAQ](https://github.com/daviscook477/BaseMod/wiki/FAQ)
