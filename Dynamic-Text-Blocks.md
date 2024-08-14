@@ -66,6 +66,9 @@ If you are a translator and the mod you are working with uses dynamic text for p
 "General use case for something that normally draws 1"
 "DESCRIPTION": "{@@}Gain !B! Block. NL Draw !M! card{!M!|>1=s}."
 
+"Example of using repeat to show energy icons from magic number."
+"DESCRIPTION": "{@@}Gain{!M!|repeat= [E]|>4= !M! [E]}."
+
 "Example with 2 dynamic text blocks and where a dynamic variable is used inside a case"
 "DESCRIPTION": "{@@}The first {!M!|@=Orb|>1=!M! Orbs} you Channel each turn {!M!|@=is|>1=are} Evoked."
 
