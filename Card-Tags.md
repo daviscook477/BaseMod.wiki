@@ -16,7 +16,7 @@ Slay the Spire comes with some tags by default:
   * A card tagged with this counts as a "Strike" for Perfected Strike.
   * Your basic Strike should be tagged with both `BASIC_STRIKE` and `STRIKE` if it is to work with Perfected Strike.
 * `AbstractCard.CardTags.HEALING`
-  * A card tagged with this cannot be randomly generated during combat. It's purpose is to avoid players stalling in battle to randomly generate healing.
+  * A card tagged with this cannot be randomly generated during combat. It's purpose is to avoid players stalling in battle to randomly generate healing or other forms of meta-scaling.
 
 BaseMod comes with some tags by default:
 * `BaseModCardTags.FORM`
