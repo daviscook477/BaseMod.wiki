@@ -73,3 +73,15 @@ When the post processor is not needed. Don't forget to clean it up.
 ScreenPostProcessorManager.removePostProcessor(postProcessor);
 ```
 
+## Additional uniforms
+
+BaseMod pass a set of additional uniforms to custom shaders.
+
+```glsl
+uniform float u_scale;
+uniform vec2 u_screenSize;
+
+// These uniforms are defined below:
+// u_scale = com.megacrit.cardcrawl.core.Settings.scale;
+// u_screenSize = vec2(com.megacrit.cardcrawl.core.Settings.WIDTH, com.megacrit.cardcrawl.core.Settings.HEIGHT);
+```
