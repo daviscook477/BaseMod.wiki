@@ -102,7 +102,7 @@ When the config fields are modified using the mod's config panel, they will be u
         MyMod.configVariable.save();
 ```
 
-If you want to use an unsupported type with `EasyConfigPanel` instead of making your own config panel, you can use `EasyConfigPanel.registerFieldType`. You will need to provide a UI element, a new or already existing class, that can support the type. [You can reference the code to register the supported types here.]()
+If you want to use an unsupported type with `EasyConfigPanel` instead of making your own config panel, you can use `EasyConfigPanel.registerFieldType`. You will need to provide a UI element, a new or already existing class, that can support the type. [You can reference the code to register the supported types here.](https://github.com/daviscook477/BaseMod/blob/master/mod/src/main/java/basemod/EasyConfigPanel.java#L256)
 
 # Making Your Own Config Panel
 
