@@ -6,6 +6,8 @@ These are `32x32` images used to represent mods that display under the title on 
 * `ModPanel.addLabel(String text, float x, float y, Consumer<ModLabel> updateEvent)` - add a label to your settings menu.
 * There is some more functionality here, but it is likely to changed soon and/or cleaned up.
 
+[More details on making a ModPanel here.](https://github.com/daviscook477/BaseMod/wiki/Mod-Config-and-Panel)
+
 # Example
 
 ```java
