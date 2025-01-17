@@ -86,7 +86,11 @@ Under `TEXT_DICT`, make entries matching the names of the fields in your config 
 
 ### Extras
 
-To use the config fields, simply check them wherever you need to eg. `if (MyModConfig.enableSomething)`. When they are modified using the mod's config panel, they will be updated and saved automatically. If you modify these fields yourself (outside of the normal config panel), you will have to also save them manually. To do this, you'll need to store the instance you register in `BaseMod.registerModBadge` and call `save()` on it.
+To use the config fields, simply check them wherever you need to eg. `if (MyModConfig.enableSomething)`.
+
+You can modify the spacing between UI elements on the panel by calling `setPadding` in the constructor. The default value is `8.0f`.
+
+When the config fields are modified using the mod's config panel, they will be updated and saved automatically. If you modify these fields yourself (outside of the normal config panel), you will have to also save them manually. To do this, you'll need to store the instance you register in `BaseMod.registerModBadge` and call `save()` on it.
 
 ```java
         //receivePostInitialize
