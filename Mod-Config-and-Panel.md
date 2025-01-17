@@ -48,6 +48,8 @@ public class MyModConfig extends EasyConfigPanel {
 
 These static fields will automatically be used as configuration options. The value they're set to will be their default value. For numeric fields, you will likely want to set a range of values they can be. You can do this by calling `setNumberRange` in the constructor, using the field's name, minimum, and maximum values.
 
+For `String`s, you can call `setupTextField` to control the size of the text field, the character limit, what characters are allowed, and a final check on if the entered value should be allowed.
+
 With this, your mod config should be functional. However, the options in the panel won't have proper names. For this, you'll need to make a UIStrings entry.
 
 ### Config Text
