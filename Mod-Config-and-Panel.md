@@ -4,7 +4,7 @@ Register the badge by calling `BaseMod.registerModBadge` in `receivePostInitiali
 
 
 # EasyConfigPanel
-If you only need a simple config menu, you can probably use `EasyConfigPanel`. If you want something more complicated, see [the section below]().
+If you only need a simple config menu, you can probably use `EasyConfigPanel`. If you want something more complicated, see [the section below](https://github.com/daviscook477/BaseMod/wiki/Mod-Config-and-Panel#making-your-own-config-panel).
 
 To use `EasyConfigPanel`, first create a class extending `EasyConfigPanel`. This example will be utilizing fields and methods common to most Slay the Spire mod templates. `MyMod` would be your main mod file, where `receivePostInitialize` occurs.
 
