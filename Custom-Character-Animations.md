@@ -1,4 +1,4 @@
-# Spine/Dragonbones Animations (Game Native) (by [Subcouture](https://github.com/subcouture))
+# Spine/Dragonbones Animations (Game Native)
 
 **Spine** is the toolkit Megacrit used to create their animations, and thus Spine has the best support within the game engine, with a smaller performance hit compared to both of the options below. However, a license for Spine costs USD99, which is a little outside what most people would like to spend on their Slay the Spire mod. If you already own it for some reason, great! But for the the rest of us, there's **Dragonbones**, which exports to Spine format. **[Grab it here.](https://docs.egret.com/dragonbones/en)** ([Dragonbones is on github too!](https://github.com/DragonBones))
 
@@ -35,7 +35,7 @@ And then start your animation using
 
 And then you should be good to go!
 
-# Spriter Animations (by https://github.com/kiooeht)
+# Spriter Animations
 
 Get **Spriter** from https://brashmonkey.com/forum/index.php?/files/category/8-software/ and use it to create your animation. This will require having your character model split up into separate textures so you can move them about individually and some knowledge of skeletal animation. Try taking a look on youtube for "spriter tutorial". This is the official tutorial playlist from BrashMonkey https://www.youtube.com/playlist?list=PL8Vej0NhCcI5sxOT64-Z31LW59VUyAVfr. Once you've made your spriter file, copy it to the resources directory for your mod. Then when defining your class that **extends** `CustomPlayer` when you make your call to `super` you will want to use this constructor:
 
