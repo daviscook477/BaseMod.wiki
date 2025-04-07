@@ -88,7 +88,7 @@ BaseMod.addEvent(new AddEventParams.Builder(MySecondEvent.ID, MySecondEvent.clas
 
 * `eventType(EventUtils.EventType eventType)` : This specifies the type of event. 
 
-   `EventType.NORMAL` : Normal events can only be seen once, regardless of where they can appear.
+   `EventType.NORMAL` : Normal events can only be seen once (once every three acts, in endless), regardless of where they can appear.
 
    `EventType.ONE_TIME` : SpecialOneTimeEvents can only be seen once, but are rarer.
 
