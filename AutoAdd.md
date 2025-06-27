@@ -26,6 +26,10 @@ public void receiveEditCards()
   * `packageName` : The name of a package to search (i.e. `"mymod.cards"`), any classes outside this package will be ignored.
 * `packageFilter(Class<?> packageClass)`
   * `packageClass` : The class type of a class in a package you want to search (i.e. `MyAbstractCard.class`), any classes outside the package this class is in will be ignored.
+* `notPackageFilter(String packageName)`
+  * `packageName` : The name of a package to be excluded from search (i.e. `"mymod.cards"`), any classes inside this package will be ignored.
+* `notPackageFilter(Class<?> packageClass)`
+  * `packageClass` : The class type of a class in a package you want to exclude from search (i.e. `MyAbstractCard.class`), any classes inside the package this class is in will be ignored.
 * `filter(ClassFilter filter)`
   * `filter` : Custom filter for which classes to include/exclude during the search.
 
