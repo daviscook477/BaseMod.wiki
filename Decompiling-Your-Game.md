@@ -10,14 +10,15 @@ There are multiple ways to look at decompiled source code. The three most popula
 * JD-GUI a powerful compiler with the best search feature but issues with switch-cases
 * luyten the most accurate decompiler however it has the weakest search feature and no nested display of class structure so generally less recommended than the others
 
-For this tutorial we'll cover JD-GUI since that one tend to be the most accurate and effective for most use-cases.
+For this tutorial we'll cover JD-GUI Duo, since JD-GUI tends to be the most accurate and effective and Duo is the most up-to-date version of it (older versions of JD-GUI will work fine but are slightly less accurate).
 
 # How to install and use JD-GUI
 Follow these steps to decompile the game:
 
-1. Download the [JD-GUI Java Decompiler](http://jd.benow.ca/). Click the download tab and then grab the `.jar` version which will look something like `jd-gui-1.4.0.jar`
-2. Launch JD-GUI with `jd-gui.exe` and then when it prompts you to find a jar to decompile go ahead and navigate to your **Slay The Spire** folder (for Steam users - check `Program Files/Steam/steamapps/common`) and select `desktop-1.0.jar`. If it does not automatically prompt you go to *File* -> *Open File...* ![Open File Image](https://raw.githubusercontent.com/daviscook477/BaseMod/master/github_resources/wiki/decompile_open.png)
-3. This will open a view in which you can look at the decompiled source code.
+1. Download the [JD-GUI Duo Java Decompiler](https://github.com/nbauma109/jd-gui-duo?tab=readme-ov-file#jd-gui-duo) and extract the contents of the archive
+2. Launch JD-GUI Duo using the `.exe` included in the download (something like `jd-gui-duo-2.0.97-SNAPSHOT.exe`)
+3. When it prompts you to find a jar to decompile go ahead and navigate to your **Slay The Spire** folder (for Steam users - check `Program Files/Steam/steamapps/common`) and select `desktop-1.0.jar`. If it does not automatically prompt you go to *File* -> *Open File...* ![Open File Image](https://raw.githubusercontent.com/daviscook477/BaseMod/master/github_resources/wiki/decompile_open.png)
+4. This will open a view in which you can look at the decompiled source code.
 
 # Tips
 ## Where to look for code
