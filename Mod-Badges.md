@@ -1,6 +1,6 @@
 # Description
 
-These are `32x32` images used to represent mods that display under the title on the main menu. Clicking one opens that mod's settings menu.
+These are `32x32` images placed next to mods' names in the in-game Mods screen, accessible from the main menu. Registering a badge is required to also register a settings menu.
 * `BaseMod.registerModBadge(Texture texture, String modName, String author, String description, ModPanel settingsPanel)` - register your Mod Badge with **BaseMod**.
 * `ModPanel.addButton(float x, float y, Consumer<ModButton> clickEvent)` - add a button to your settings menu.
 * `ModPanel.addLabel(String text, float x, float y, Consumer<ModLabel> updateEvent)` - add a label to your settings menu.
