@@ -84,7 +84,7 @@ Under `TEXT_DICT`, make entries matching the names of the fields in your config 
   }
 ```
 
-### Extras
+### Use
 
 To use the config fields, simply check them wherever you need to eg. `if (MyModConfig.enableSomething)`.
 
